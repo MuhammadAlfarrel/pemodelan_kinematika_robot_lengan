@@ -1,0 +1,579 @@
+[0.000000] (-) TimerEvent: {}
+[0.000585] (Manipulator_Pro_Gripper_Parent_description) JobQueued: {'identifier': 'Manipulator_Pro_Gripper_Parent_description', 'dependencies': OrderedDict()}
+[0.000631] (manipulator_kinematics) JobQueued: {'identifier': 'manipulator_kinematics', 'dependencies': OrderedDict()}
+[0.000656] (manipulator_twin) JobQueued: {'identifier': 'manipulator_twin', 'dependencies': OrderedDict([('Manipulator_Pro_Gripper_Parent_description', '/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description'), ('manipulator_kinematics', '/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics')])}
+[0.000689] (Manipulator_Pro_Gripper_Parent_description) JobStarted: {'identifier': 'Manipulator_Pro_Gripper_Parent_description'}
+[0.099819] (-) TimerEvent: {}
+[0.199977] (-) TimerEvent: {}
+[0.300136] (-) TimerEvent: {}
+[0.400290] (-) TimerEvent: {}
+[0.500449] (-) TimerEvent: {}
+[0.600604] (-) TimerEvent: {}
+[0.700768] (-) TimerEvent: {}
+[0.800947] (-) TimerEvent: {}
+[0.901117] (-) TimerEvent: {}
+[0.991162] (Manipulator_Pro_Gripper_Parent_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/build', '--no-deps', 'symlink_data'], 'cwd': '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('AI_AGENT', 'claude-code_2-1-352_agent'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'alfarrel'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'id_ID.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF', '1'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.352'), ('CLAUDE_CODE_SESSION_ATTENDED', '1'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CLAUDE_CODE_MESSAGING_TOKEN', 'b786b4a468ca98d46357540a05727e11'), ('HOME', '/home/alfarrel'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/alfarrel/tugas_akhir/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('LATEXWORKSHOP_DOCKER_PATH', 'docker'), ('NVM_BIN', '/home/alfarrel/.nvm/versions/node/v26.13.1/bin'), ('NVM_INC', '/home/alfarrel/.nvm/versions/node/v26.13.1/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-57a960d1-1.14-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '4709'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('LATEXWORKSHOP_DOCKER_LATEX', ''), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '4984'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_CHROME', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '29604'), ('NVM_DIR', '/home/alfarrel/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alfarrel'), ('CLAUDE_CODE_EMIT_STARTUP_TIMING', '1'), ('JOURNAL_STREAM', '8:1019231'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_QUESTION_PREVIEW_FORMAT', 'markdown'), ('CLAUDE_CODE_CHILD_NOTES_DIR', '/tmp/claude-1000/-home-alfarrel-tugas-akhir-ros2-ws/c9827382-1c2c-4188-ae99-4cd454191e74/started'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alfarrel'), ('BUN_ENABLE_CRASH_REPORTING', '0'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/alfarrel/.local/bin:/home/alfarrel/.local/bin:/opt/ros/humble/bin:/home/alfarrel/.nvm/versions/node/v26.13.1/bin:/home/alfarrel/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/roxyezss-computer:@/tmp/.ICE-unix/4952,unix/roxyezss-computer:/tmp/.ICE-unix/4952'), ('INVOCATION_ID', 'be46a683c67a41638ccf5426f3d6b003'), ('VSCODE_NODE_COMPILE_CACHE_ROOT', '/usr/share/code/resources/app/node-compile-cache'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CLAUDE_EFFORT', 'medium'), ('DISPLAY', ':1'), ('CLAUDE_PID', '49322'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('CLAUDE_CODE_STARTUP_FAILURE_RESULTS', '1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', 'c9827382-1c2c-4188-ae99-4cd454191e74'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_NODE_COMPILE_CACHE_KIND', 'extension-host'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description'), ('CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS', '0'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/alfarrel/.config/Code/CachedData/661626d0e72f97806550790a98fb87116c9db825'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/alfarrel/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/alfarrel/.vscode/extensions/anthropic.claude-code-2.1.352-linux-x64/resources/native-binary/claude'), ('PYTHONPATH', '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/build/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('CLAUDE_CODE_PERSONS_COREDUMP_FILTER', '0x33'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('MANPATH', '/home/alfarrel/.nvm/versions/node/v26.13.1/share/man:'), ('CLAUDE_CODE_MESSAGING_SOCKET', '/run/user/1000/cc-socks/49322.sock'), ('CMAKE_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface'), ('VSCODE_PID', '29604')]), 'shell': False}
+[1.001249] (-) TimerEvent: {}
+[1.101414] (-) TimerEvent: {}
+[1.201582] (-) TimerEvent: {}
+[1.241514] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'running develop\n'}
+[1.301689] (-) TimerEvent: {}
+[1.384523] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'running egg_info\n'}
+[1.384674] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'creating Manipulator_Pro_Gripper_Parent_description.egg-info\n'}
+[1.385228] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'writing Manipulator_Pro_Gripper_Parent_description.egg-info/PKG-INFO\n'}
+[1.385585] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'writing dependency_links to Manipulator_Pro_Gripper_Parent_description.egg-info/dependency_links.txt\n'}
+[1.385768] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'writing entry points to Manipulator_Pro_Gripper_Parent_description.egg-info/entry_points.txt\n'}
+[1.385940] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'writing requirements to Manipulator_Pro_Gripper_Parent_description.egg-info/requires.txt\n'}
+[1.386157] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'writing top-level names to Manipulator_Pro_Gripper_Parent_description.egg-info/top_level.txt\n'}
+[1.386327] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b"writing manifest file 'Manipulator_Pro_Gripper_Parent_description.egg-info/SOURCES.txt'\n"}
+[1.387176] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b"reading manifest file 'Manipulator_Pro_Gripper_Parent_description.egg-info/SOURCES.txt'\n"}
+[1.387884] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b"writing manifest file 'Manipulator_Pro_Gripper_Parent_description.egg-info/SOURCES.txt'\n"}
+[1.389320] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'running build_ext\n'}
+[1.389534] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'Creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages/Manipulator-Pro-Gripper-Parent-description.egg-link (link to .)\n'}
+[1.390104] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'\n'}
+[1.390175] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'Installed /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description\n'}
+[1.390246] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'running symlink_data\n'}
+[1.390373] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/ament_index\n'}
+[1.390643] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/ament_index/resource_index\n'}
+[1.390822] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/ament_index/resource_index/packages\n'}
+[1.390940] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/resource/Manipulator_Pro_Gripper_Parent_description -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/ament_index/resource_index/packages\n'}
+[1.391031] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/package.xml -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description\n'}
+[1.391110] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/launch\n'}
+[1.391178] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/launch/display.launch.py -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/launch\n'}
+[1.391255] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/urdf\n'}
+[1.391311] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/urdf/materials.xacro -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/urdf\n'}
+[1.391458] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/urdf/Manipulator_Pro_Gripper_Parent.hybrid_mock.xacro -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/urdf\n'}
+[1.391563] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/urdf/Manipulator_Pro_Gripper_Parent.ros2control -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/urdf\n'}
+[1.391645] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/urdf/Manipulator_Pro_Gripper_Parent.gazebo -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/urdf\n'}
+[1.391721] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/urdf/Manipulator_Pro_Gripper_Parent.dynamixel.xacro -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/urdf\n'}
+[1.391933] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/urdf/Manipulator_Pro_Gripper_Parent.xacro -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/urdf\n'}
+[1.392098] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392219] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/arm_link_2_1.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392280] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/arm_link_4_1.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392337] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/gripper_right_1.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392381] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/gripper_base_1.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392423] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/arm_link_3_1.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392463] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/base_link.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392504] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/gripper_left_1.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392541] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/arm_link_1_1.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392580] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/meshes/base_link_upper_1.stl -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/meshes\n'}
+[1.392619] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/config\n'}
+[1.392657] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/config/display.rviz -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/config\n'}
+[1.392703] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/config/ros2_controllers_mirror.yaml -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/config\n'}
+[1.392751] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/config/ros_gz_bridge_gazebo.yaml -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/config\n'}
+[1.392793] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/config/ros2_controllers_position.yaml -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/config\n'}
+[1.392871] (Manipulator_Pro_Gripper_Parent_description) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/config/99-u2d2-latency.rules -> /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/config\n'}
+[1.401775] (-) TimerEvent: {}
+[1.420580] (Manipulator_Pro_Gripper_Parent_description) CommandEnded: {'returncode': 0}
+[1.444563] (Manipulator_Pro_Gripper_Parent_description) JobEnded: {'identifier': 'Manipulator_Pro_Gripper_Parent_description', 'rc': 0}
+[1.444857] (manipulator_kinematics) JobStarted: {'identifier': 'manipulator_kinematics'}
+[1.450688] (manipulator_kinematics) JobProgress: {'identifier': 'manipulator_kinematics', 'progress': 'cmake'}
+[1.451966] (manipulator_kinematics) Command: {'cmd': ['/usr/bin/cmake', '/home/alfarrel/tugas_akhir/magang/src/manipulator_kinematics', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics'], 'cwd': '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('AI_AGENT', 'claude-code_2-1-352_agent'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'alfarrel'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'id_ID.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF', '1'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.352'), ('CLAUDE_CODE_SESSION_ATTENDED', '1'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CLAUDE_CODE_MESSAGING_TOKEN', 'b786b4a468ca98d46357540a05727e11'), ('HOME', '/home/alfarrel'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/alfarrel/tugas_akhir/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('LATEXWORKSHOP_DOCKER_PATH', 'docker'), ('NVM_BIN', '/home/alfarrel/.nvm/versions/node/v26.13.1/bin'), ('NVM_INC', '/home/alfarrel/.nvm/versions/node/v26.13.1/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-57a960d1-1.14-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '4709'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('LATEXWORKSHOP_DOCKER_LATEX', ''), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '4984'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_CHROME', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '29604'), ('NVM_DIR', '/home/alfarrel/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alfarrel'), ('CLAUDE_CODE_EMIT_STARTUP_TIMING', '1'), ('JOURNAL_STREAM', '8:1019231'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_QUESTION_PREVIEW_FORMAT', 'markdown'), ('CLAUDE_CODE_CHILD_NOTES_DIR', '/tmp/claude-1000/-home-alfarrel-tugas-akhir-ros2-ws/c9827382-1c2c-4188-ae99-4cd454191e74/started'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alfarrel'), ('BUN_ENABLE_CRASH_REPORTING', '0'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/alfarrel/.local/bin:/home/alfarrel/.local/bin:/opt/ros/humble/bin:/home/alfarrel/.nvm/versions/node/v26.13.1/bin:/home/alfarrel/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/roxyezss-computer:@/tmp/.ICE-unix/4952,unix/roxyezss-computer:/tmp/.ICE-unix/4952'), ('INVOCATION_ID', 'be46a683c67a41638ccf5426f3d6b003'), ('VSCODE_NODE_COMPILE_CACHE_ROOT', '/usr/share/code/resources/app/node-compile-cache'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CLAUDE_EFFORT', 'medium'), ('DISPLAY', ':1'), ('CLAUDE_PID', '49322'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('CLAUDE_CODE_STARTUP_FAILURE_RESULTS', '1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', 'c9827382-1c2c-4188-ae99-4cd454191e74'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_NODE_COMPILE_CACHE_KIND', 'extension-host'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics'), ('CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS', '0'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/alfarrel/.config/Code/CachedData/661626d0e72f97806550790a98fb87116c9db825'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/alfarrel/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/alfarrel/.vscode/extensions/anthropic.claude-code-2.1.352-linux-x64/resources/native-binary/claude'), ('PYTHONPATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/build/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('CLAUDE_CODE_PERSONS_COREDUMP_FILTER', '0x33'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('MANPATH', '/home/alfarrel/.nvm/versions/node/v26.13.1/share/man:'), ('CLAUDE_CODE_MESSAGING_SOCKET', '/run/user/1000/cc-socks/49322.sock'), ('CMAKE_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble'), ('VSCODE_PID', '29604')]), 'shell': False}
+[1.501872] (-) TimerEvent: {}
+[1.558911] (manipulator_kinematics) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.601983] (-) TimerEvent: {}
+[1.640599] (manipulator_kinematics) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.650738] (manipulator_kinematics) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.702052] (-) TimerEvent: {}
+[1.726064] (manipulator_kinematics) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.733145] (manipulator_kinematics) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.733629] (manipulator_kinematics) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.734128] (manipulator_kinematics) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.737631] (manipulator_kinematics) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.802145] (-) TimerEvent: {}
+[1.813968] (manipulator_kinematics) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.819588] (manipulator_kinematics) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.819833] (manipulator_kinematics) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.820262] (manipulator_kinematics) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.826079] (manipulator_kinematics) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.902266] (-) TimerEvent: {}
+[1.985305] (manipulator_kinematics) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.002356] (-) TimerEvent: {}
+[2.053890] (manipulator_kinematics) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.102458] (-) TimerEvent: {}
+[2.145305] (manipulator_kinematics) StdoutLine: {'line': b'-- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.202556] (-) TimerEvent: {}
+[2.213458] (manipulator_kinematics) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.222018] (manipulator_kinematics) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.236318] (manipulator_kinematics) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.254228] (manipulator_kinematics) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.276310] (manipulator_kinematics) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.302649] (-) TimerEvent: {}
+[2.341291] (manipulator_kinematics) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.346824] (manipulator_kinematics) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.11 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.402745] (-) TimerEvent: {}
+[2.462760] (manipulator_kinematics) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[2.495870] (manipulator_kinematics) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[2.502845] (-) TimerEvent: {}
+[2.546608] (manipulator_kinematics) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.561673] (manipulator_kinematics) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[2.602946] (-) TimerEvent: {}
+[2.644673] (manipulator_kinematics) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[2.644943] (manipulator_kinematics) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.703045] (-) TimerEvent: {}
+[2.720561] (manipulator_kinematics) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[2.722408] (manipulator_kinematics) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[2.794892] (manipulator_kinematics) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.23 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[2.803136] (-) TimerEvent: {}
+[2.843629] (manipulator_kinematics) StdoutLine: {'line': b'-- Found control_msgs: 4.9.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[2.903267] (-) TimerEvent: {}
+[2.933318] (manipulator_kinematics) StdoutLine: {'line': b'-- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[2.947131] (manipulator_kinematics) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.2 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[2.974915] (manipulator_kinematics) StdoutLine: {'line': b'-- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)\n'}
+[2.989968] (manipulator_kinematics) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[3.003358] (-) TimerEvent: {}
+[3.060281] (manipulator_kinematics) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[3.103475] (-) TimerEvent: {}
+[3.105658] (manipulator_kinematics) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.15 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[3.110866] (manipulator_kinematics) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[3.182135] (manipulator_kinematics) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.202328] (manipulator_kinematics) StdoutLine: {'line': b'-- Generating done\n'}
+[3.203545] (-) TimerEvent: {}
+[3.207933] (manipulator_kinematics) StdoutLine: {'line': b'-- Build files have been written to: /home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics\n'}
+[3.221719] (manipulator_kinematics) CommandEnded: {'returncode': 0}
+[3.222619] (manipulator_kinematics) JobProgress: {'identifier': 'manipulator_kinematics', 'progress': 'build'}
+[3.224081] (manipulator_kinematics) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics'], 'cwd': '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('AI_AGENT', 'claude-code_2-1-352_agent'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'alfarrel'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'id_ID.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF', '1'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.352'), ('CLAUDE_CODE_SESSION_ATTENDED', '1'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CLAUDE_CODE_MESSAGING_TOKEN', 'b786b4a468ca98d46357540a05727e11'), ('HOME', '/home/alfarrel'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/alfarrel/tugas_akhir/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('LATEXWORKSHOP_DOCKER_PATH', 'docker'), ('NVM_BIN', '/home/alfarrel/.nvm/versions/node/v26.13.1/bin'), ('NVM_INC', '/home/alfarrel/.nvm/versions/node/v26.13.1/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-57a960d1-1.14-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '4709'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('LATEXWORKSHOP_DOCKER_LATEX', ''), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '4984'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_CHROME', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '29604'), ('NVM_DIR', '/home/alfarrel/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alfarrel'), ('CLAUDE_CODE_EMIT_STARTUP_TIMING', '1'), ('JOURNAL_STREAM', '8:1019231'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_QUESTION_PREVIEW_FORMAT', 'markdown'), ('CLAUDE_CODE_CHILD_NOTES_DIR', '/tmp/claude-1000/-home-alfarrel-tugas-akhir-ros2-ws/c9827382-1c2c-4188-ae99-4cd454191e74/started'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alfarrel'), ('BUN_ENABLE_CRASH_REPORTING', '0'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/alfarrel/.local/bin:/home/alfarrel/.local/bin:/opt/ros/humble/bin:/home/alfarrel/.nvm/versions/node/v26.13.1/bin:/home/alfarrel/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/roxyezss-computer:@/tmp/.ICE-unix/4952,unix/roxyezss-computer:/tmp/.ICE-unix/4952'), ('INVOCATION_ID', 'be46a683c67a41638ccf5426f3d6b003'), ('VSCODE_NODE_COMPILE_CACHE_ROOT', '/usr/share/code/resources/app/node-compile-cache'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CLAUDE_EFFORT', 'medium'), ('DISPLAY', ':1'), ('CLAUDE_PID', '49322'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('CLAUDE_CODE_STARTUP_FAILURE_RESULTS', '1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', 'c9827382-1c2c-4188-ae99-4cd454191e74'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_NODE_COMPILE_CACHE_KIND', 'extension-host'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics'), ('CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS', '0'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/alfarrel/.config/Code/CachedData/661626d0e72f97806550790a98fb87116c9db825'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/alfarrel/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/alfarrel/.vscode/extensions/anthropic.claude-code-2.1.352-linux-x64/resources/native-binary/claude'), ('PYTHONPATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/build/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('CLAUDE_CODE_PERSONS_COREDUMP_FILTER', '0x33'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('MANPATH', '/home/alfarrel/.nvm/versions/node/v26.13.1/share/man:'), ('CLAUDE_CODE_MESSAGING_SOCKET', '/run/user/1000/cc-socks/49322.sock'), ('CMAKE_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble'), ('VSCODE_PID', '29604')]), 'shell': False}
+[3.278676] (manipulator_kinematics) StdoutLine: {'line': b'[  9%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\n'}
+[3.278929] (manipulator_kinematics) StdoutLine: {'line': b'[ 18%] Building CXX object CMakeFiles/kinematics_core.dir/src/chain_kinematics.cpp.o\n'}
+[3.303663] (-) TimerEvent: {}
+[3.403821] (-) TimerEvent: {}
+[3.503984] (-) TimerEvent: {}
+[3.604175] (-) TimerEvent: {}
+[3.704361] (-) TimerEvent: {}
+[3.804521] (-) TimerEvent: {}
+[3.904676] (-) TimerEvent: {}
+[4.004841] (-) TimerEvent: {}
+[4.105029] (-) TimerEvent: {}
+[4.185053] (manipulator_kinematics) StdoutLine: {'line': b'[ 27%] Linking CXX static library libgtest_main.a\n'}
+[4.205150] (-) TimerEvent: {}
+[4.222091] (manipulator_kinematics) StdoutLine: {'line': b'[ 27%] Built target gtest_main\n'}
+[4.244852] (manipulator_kinematics) StdoutLine: {'line': b'[ 36%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\n'}
+[4.305255] (-) TimerEvent: {}
+[4.405422] (-) TimerEvent: {}
+[4.505694] (-) TimerEvent: {}
+[4.605879] (-) TimerEvent: {}
+[4.706052] (-) TimerEvent: {}
+[4.806231] (-) TimerEvent: {}
+[4.906439] (-) TimerEvent: {}
+[5.006666] (-) TimerEvent: {}
+[5.106823] (-) TimerEvent: {}
+[5.206990] (-) TimerEvent: {}
+[5.307188] (-) TimerEvent: {}
+[5.407365] (-) TimerEvent: {}
+[5.507526] (-) TimerEvent: {}
+[5.607685] (-) TimerEvent: {}
+[5.707854] (-) TimerEvent: {}
+[5.808064] (-) TimerEvent: {}
+[5.908246] (-) TimerEvent: {}
+[6.008431] (-) TimerEvent: {}
+[6.108616] (-) TimerEvent: {}
+[6.208794] (-) TimerEvent: {}
+[6.308960] (-) TimerEvent: {}
+[6.409133] (-) TimerEvent: {}
+[6.509309] (-) TimerEvent: {}
+[6.609480] (-) TimerEvent: {}
+[6.709661] (-) TimerEvent: {}
+[6.809840] (-) TimerEvent: {}
+[6.910021] (-) TimerEvent: {}
+[7.010196] (-) TimerEvent: {}
+[7.110364] (-) TimerEvent: {}
+[7.210537] (-) TimerEvent: {}
+[7.310700] (-) TimerEvent: {}
+[7.410861] (-) TimerEvent: {}
+[7.511049] (-) TimerEvent: {}
+[7.611231] (-) TimerEvent: {}
+[7.711400] (-) TimerEvent: {}
+[7.811581] (-) TimerEvent: {}
+[7.911754] (-) TimerEvent: {}
+[8.011926] (-) TimerEvent: {}
+[8.112043] (-) TimerEvent: {}
+[8.212207] (-) TimerEvent: {}
+[8.312366] (-) TimerEvent: {}
+[8.412527] (-) TimerEvent: {}
+[8.512688] (-) TimerEvent: {}
+[8.612854] (-) TimerEvent: {}
+[8.713029] (-) TimerEvent: {}
+[8.813191] (-) TimerEvent: {}
+[8.913361] (-) TimerEvent: {}
+[9.013527] (-) TimerEvent: {}
+[9.113701] (-) TimerEvent: {}
+[9.214047] (-) TimerEvent: {}
+[9.314309] (-) TimerEvent: {}
+[9.414466] (-) TimerEvent: {}
+[9.514636] (-) TimerEvent: {}
+[9.614844] (-) TimerEvent: {}
+[9.715050] (-) TimerEvent: {}
+[9.732466] (manipulator_kinematics) StdoutLine: {'line': b'[ 45%] Linking CXX static library libgtest.a\n'}
+[9.773600] (manipulator_kinematics) StdoutLine: {'line': b'[ 45%] Built target gtest\n'}
+[9.815149] (-) TimerEvent: {}
+[9.915320] (-) TimerEvent: {}
+[10.015481] (-) TimerEvent: {}
+[10.115634] (-) TimerEvent: {}
+[10.215837] (-) TimerEvent: {}
+[10.316032] (-) TimerEvent: {}
+[10.416232] (-) TimerEvent: {}
+[10.516420] (-) TimerEvent: {}
+[10.530056] (manipulator_kinematics) StdoutLine: {'line': b'[ 54%] Linking CXX static library libkinematics_core.a\n'}
+[10.564362] (manipulator_kinematics) StdoutLine: {'line': b'[ 54%] Built target kinematics_core\n'}
+[10.583693] (manipulator_kinematics) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/test_chain_kinematics.dir/test/test_chain_kinematics.cpp.o\n'}
+[10.586665] (manipulator_kinematics) StdoutLine: {'line': b'[ 72%] Building CXX object CMakeFiles/kinematics_tool.dir/src/kinematics_tool_node.cpp.o\n'}
+[10.616505] (-) TimerEvent: {}
+[10.716691] (-) TimerEvent: {}
+[10.816890] (-) TimerEvent: {}
+[10.917065] (-) TimerEvent: {}
+[11.017271] (-) TimerEvent: {}
+[11.117497] (-) TimerEvent: {}
+[11.217675] (-) TimerEvent: {}
+[11.317882] (-) TimerEvent: {}
+[11.418052] (-) TimerEvent: {}
+[11.518217] (-) TimerEvent: {}
+[11.618391] (-) TimerEvent: {}
+[11.718584] (-) TimerEvent: {}
+[11.818783] (-) TimerEvent: {}
+[11.918987] (-) TimerEvent: {}
+[12.019215] (-) TimerEvent: {}
+[12.119438] (-) TimerEvent: {}
+[12.219627] (-) TimerEvent: {}
+[12.319791] (-) TimerEvent: {}
+[12.419961] (-) TimerEvent: {}
+[12.520184] (-) TimerEvent: {}
+[12.620407] (-) TimerEvent: {}
+[12.720581] (-) TimerEvent: {}
+[12.820750] (-) TimerEvent: {}
+[12.920924] (-) TimerEvent: {}
+[13.021042] (-) TimerEvent: {}
+[13.121196] (-) TimerEvent: {}
+[13.221369] (-) TimerEvent: {}
+[13.321568] (-) TimerEvent: {}
+[13.421745] (-) TimerEvent: {}
+[13.521910] (-) TimerEvent: {}
+[13.622060] (-) TimerEvent: {}
+[13.722248] (-) TimerEvent: {}
+[13.822418] (-) TimerEvent: {}
+[13.922588] (-) TimerEvent: {}
+[13.988201] (manipulator_kinematics) StdoutLine: {'line': b'[ 81%] Linking CXX executable test_chain_kinematics\n'}
+[14.022680] (-) TimerEvent: {}
+[14.085321] (manipulator_kinematics) StdoutLine: {'line': b'[ 81%] Built target test_chain_kinematics\n'}
+[14.094209] (manipulator_kinematics) StdoutLine: {'line': b'[ 90%] Building CXX object CMakeFiles/kinematics_tool.dir/src/urdf_chain_loader.cpp.o\n'}
+[14.122776] (-) TimerEvent: {}
+[14.222932] (-) TimerEvent: {}
+[14.323046] (-) TimerEvent: {}
+[14.423206] (-) TimerEvent: {}
+[14.523365] (-) TimerEvent: {}
+[14.623539] (-) TimerEvent: {}
+[14.723712] (-) TimerEvent: {}
+[14.823881] (-) TimerEvent: {}
+[14.924042] (-) TimerEvent: {}
+[15.024236] (-) TimerEvent: {}
+[15.124420] (-) TimerEvent: {}
+[15.224593] (-) TimerEvent: {}
+[15.324753] (-) TimerEvent: {}
+[15.424907] (-) TimerEvent: {}
+[15.525047] (-) TimerEvent: {}
+[15.625216] (-) TimerEvent: {}
+[15.725409] (-) TimerEvent: {}
+[15.825617] (-) TimerEvent: {}
+[15.925780] (-) TimerEvent: {}
+[16.025959] (-) TimerEvent: {}
+[16.126139] (-) TimerEvent: {}
+[16.226300] (-) TimerEvent: {}
+[16.326632] (-) TimerEvent: {}
+[16.426809] (-) TimerEvent: {}
+[16.526988] (-) TimerEvent: {}
+[16.627157] (-) TimerEvent: {}
+[16.727325] (-) TimerEvent: {}
+[16.827513] (-) TimerEvent: {}
+[16.927663] (-) TimerEvent: {}
+[17.027827] (-) TimerEvent: {}
+[17.128039] (-) TimerEvent: {}
+[17.228218] (-) TimerEvent: {}
+[17.328367] (-) TimerEvent: {}
+[17.428539] (-) TimerEvent: {}
+[17.528702] (-) TimerEvent: {}
+[17.628855] (-) TimerEvent: {}
+[17.729050] (-) TimerEvent: {}
+[17.829255] (-) TimerEvent: {}
+[17.929449] (-) TimerEvent: {}
+[18.029621] (-) TimerEvent: {}
+[18.129772] (-) TimerEvent: {}
+[18.229924] (-) TimerEvent: {}
+[18.330043] (-) TimerEvent: {}
+[18.430199] (-) TimerEvent: {}
+[18.530379] (-) TimerEvent: {}
+[18.630553] (-) TimerEvent: {}
+[18.730707] (-) TimerEvent: {}
+[18.830860] (-) TimerEvent: {}
+[18.931020] (-) TimerEvent: {}
+[19.031173] (-) TimerEvent: {}
+[19.131334] (-) TimerEvent: {}
+[19.231489] (-) TimerEvent: {}
+[19.331678] (-) TimerEvent: {}
+[19.431886] (-) TimerEvent: {}
+[19.532052] (-) TimerEvent: {}
+[19.632226] (-) TimerEvent: {}
+[19.732423] (-) TimerEvent: {}
+[19.832605] (-) TimerEvent: {}
+[19.932758] (-) TimerEvent: {}
+[20.032909] (-) TimerEvent: {}
+[20.133067] (-) TimerEvent: {}
+[20.233276] (-) TimerEvent: {}
+[20.333447] (-) TimerEvent: {}
+[20.433609] (-) TimerEvent: {}
+[20.533779] (-) TimerEvent: {}
+[20.633938] (-) TimerEvent: {}
+[20.734113] (-) TimerEvent: {}
+[20.834280] (-) TimerEvent: {}
+[20.934454] (-) TimerEvent: {}
+[21.034642] (-) TimerEvent: {}
+[21.134818] (-) TimerEvent: {}
+[21.235012] (-) TimerEvent: {}
+[21.335188] (-) TimerEvent: {}
+[21.435359] (-) TimerEvent: {}
+[21.535532] (-) TimerEvent: {}
+[21.635660] (-) TimerEvent: {}
+[21.735867] (-) TimerEvent: {}
+[21.836041] (-) TimerEvent: {}
+[21.936200] (-) TimerEvent: {}
+[22.036363] (-) TimerEvent: {}
+[22.136513] (-) TimerEvent: {}
+[22.236664] (-) TimerEvent: {}
+[22.336841] (-) TimerEvent: {}
+[22.437049] (-) TimerEvent: {}
+[22.537213] (-) TimerEvent: {}
+[22.637377] (-) TimerEvent: {}
+[22.737575] (-) TimerEvent: {}
+[22.837786] (-) TimerEvent: {}
+[22.937987] (-) TimerEvent: {}
+[23.038191] (-) TimerEvent: {}
+[23.138360] (-) TimerEvent: {}
+[23.238551] (-) TimerEvent: {}
+[23.338729] (-) TimerEvent: {}
+[23.438904] (-) TimerEvent: {}
+[23.539066] (-) TimerEvent: {}
+[23.639277] (-) TimerEvent: {}
+[23.739488] (-) TimerEvent: {}
+[23.839677] (-) TimerEvent: {}
+[23.939856] (-) TimerEvent: {}
+[24.040028] (-) TimerEvent: {}
+[24.140214] (-) TimerEvent: {}
+[24.240408] (-) TimerEvent: {}
+[24.340568] (-) TimerEvent: {}
+[24.440736] (-) TimerEvent: {}
+[24.540928] (-) TimerEvent: {}
+[24.641065] (-) TimerEvent: {}
+[24.741267] (-) TimerEvent: {}
+[24.841441] (-) TimerEvent: {}
+[24.941595] (-) TimerEvent: {}
+[25.041773] (-) TimerEvent: {}
+[25.141961] (-) TimerEvent: {}
+[25.242130] (-) TimerEvent: {}
+[25.342293] (-) TimerEvent: {}
+[25.442460] (-) TimerEvent: {}
+[25.542620] (-) TimerEvent: {}
+[25.642798] (-) TimerEvent: {}
+[25.743002] (-) TimerEvent: {}
+[25.843157] (-) TimerEvent: {}
+[25.943329] (-) TimerEvent: {}
+[26.043518] (-) TimerEvent: {}
+[26.143687] (-) TimerEvent: {}
+[26.243851] (-) TimerEvent: {}
+[26.344026] (-) TimerEvent: {}
+[26.444205] (-) TimerEvent: {}
+[26.544418] (-) TimerEvent: {}
+[26.644593] (-) TimerEvent: {}
+[26.744764] (-) TimerEvent: {}
+[26.844939] (-) TimerEvent: {}
+[26.945115] (-) TimerEvent: {}
+[27.045278] (-) TimerEvent: {}
+[27.145448] (-) TimerEvent: {}
+[27.245623] (-) TimerEvent: {}
+[27.345793] (-) TimerEvent: {}
+[27.445963] (-) TimerEvent: {}
+[27.546152] (-) TimerEvent: {}
+[27.646323] (-) TimerEvent: {}
+[27.746469] (-) TimerEvent: {}
+[27.846637] (-) TimerEvent: {}
+[27.946806] (-) TimerEvent: {}
+[28.046961] (-) TimerEvent: {}
+[28.147126] (-) TimerEvent: {}
+[28.247275] (-) TimerEvent: {}
+[28.347426] (-) TimerEvent: {}
+[28.447575] (-) TimerEvent: {}
+[28.547729] (-) TimerEvent: {}
+[28.647889] (-) TimerEvent: {}
+[28.748045] (-) TimerEvent: {}
+[28.848193] (-) TimerEvent: {}
+[28.948345] (-) TimerEvent: {}
+[29.048495] (-) TimerEvent: {}
+[29.148646] (-) TimerEvent: {}
+[29.248800] (-) TimerEvent: {}
+[29.348967] (-) TimerEvent: {}
+[29.449155] (-) TimerEvent: {}
+[29.549365] (-) TimerEvent: {}
+[29.649544] (-) TimerEvent: {}
+[29.749741] (-) TimerEvent: {}
+[29.849947] (-) TimerEvent: {}
+[29.950156] (-) TimerEvent: {}
+[30.050329] (-) TimerEvent: {}
+[30.150502] (-) TimerEvent: {}
+[30.250658] (-) TimerEvent: {}
+[30.350825] (-) TimerEvent: {}
+[30.450988] (-) TimerEvent: {}
+[30.551164] (-) TimerEvent: {}
+[30.651356] (-) TimerEvent: {}
+[30.751532] (-) TimerEvent: {}
+[30.851707] (-) TimerEvent: {}
+[30.951969] (-) TimerEvent: {}
+[31.052171] (-) TimerEvent: {}
+[31.152338] (-) TimerEvent: {}
+[31.252488] (-) TimerEvent: {}
+[31.352638] (-) TimerEvent: {}
+[31.452819] (-) TimerEvent: {}
+[31.553032] (-) TimerEvent: {}
+[31.653222] (-) TimerEvent: {}
+[31.753392] (-) TimerEvent: {}
+[31.853572] (-) TimerEvent: {}
+[31.953752] (-) TimerEvent: {}
+[32.053948] (-) TimerEvent: {}
+[32.154157] (-) TimerEvent: {}
+[32.254344] (-) TimerEvent: {}
+[32.354522] (-) TimerEvent: {}
+[32.454673] (-) TimerEvent: {}
+[32.554831] (-) TimerEvent: {}
+[32.655018] (-) TimerEvent: {}
+[32.755187] (-) TimerEvent: {}
+[32.855336] (-) TimerEvent: {}
+[32.955494] (-) TimerEvent: {}
+[33.055655] (-) TimerEvent: {}
+[33.155816] (-) TimerEvent: {}
+[33.255966] (-) TimerEvent: {}
+[33.356136] (-) TimerEvent: {}
+[33.456292] (-) TimerEvent: {}
+[33.556469] (-) TimerEvent: {}
+[33.656650] (-) TimerEvent: {}
+[33.756801] (-) TimerEvent: {}
+[33.856964] (-) TimerEvent: {}
+[33.957137] (-) TimerEvent: {}
+[34.057303] (-) TimerEvent: {}
+[34.157481] (-) TimerEvent: {}
+[34.257631] (-) TimerEvent: {}
+[34.357790] (-) TimerEvent: {}
+[34.457942] (-) TimerEvent: {}
+[34.558113] (-) TimerEvent: {}
+[34.658319] (-) TimerEvent: {}
+[34.758535] (-) TimerEvent: {}
+[34.858718] (-) TimerEvent: {}
+[34.958883] (-) TimerEvent: {}
+[35.059059] (-) TimerEvent: {}
+[35.159237] (-) TimerEvent: {}
+[35.259410] (-) TimerEvent: {}
+[35.359597] (-) TimerEvent: {}
+[35.459757] (-) TimerEvent: {}
+[35.559927] (-) TimerEvent: {}
+[35.660045] (-) TimerEvent: {}
+[35.760206] (-) TimerEvent: {}
+[35.860377] (-) TimerEvent: {}
+[35.960547] (-) TimerEvent: {}
+[36.060711] (-) TimerEvent: {}
+[36.160865] (-) TimerEvent: {}
+[36.261025] (-) TimerEvent: {}
+[36.361189] (-) TimerEvent: {}
+[36.461367] (-) TimerEvent: {}
+[36.561536] (-) TimerEvent: {}
+[36.661706] (-) TimerEvent: {}
+[36.761877] (-) TimerEvent: {}
+[36.862120] (-) TimerEvent: {}
+[36.962286] (-) TimerEvent: {}
+[37.062459] (-) TimerEvent: {}
+[37.162636] (-) TimerEvent: {}
+[37.262807] (-) TimerEvent: {}
+[37.362980] (-) TimerEvent: {}
+[37.463163] (-) TimerEvent: {}
+[37.563327] (-) TimerEvent: {}
+[37.663480] (-) TimerEvent: {}
+[37.763645] (-) TimerEvent: {}
+[37.863812] (-) TimerEvent: {}
+[37.964015] (-) TimerEvent: {}
+[38.064213] (-) TimerEvent: {}
+[38.164403] (-) TimerEvent: {}
+[38.264592] (-) TimerEvent: {}
+[38.364762] (-) TimerEvent: {}
+[38.464960] (-) TimerEvent: {}
+[38.565133] (-) TimerEvent: {}
+[38.665311] (-) TimerEvent: {}
+[38.765495] (-) TimerEvent: {}
+[38.816296] (manipulator_kinematics) StdoutLine: {'line': b'[100%] Linking CXX executable kinematics_tool\n'}
+[38.865590] (-) TimerEvent: {}
+[38.965757] (-) TimerEvent: {}
+[39.065915] (-) TimerEvent: {}
+[39.148825] (manipulator_kinematics) StdoutLine: {'line': b'[100%] Built target kinematics_tool\n'}
+[39.161115] (manipulator_kinematics) CommandEnded: {'returncode': 0}
+[39.161743] (manipulator_kinematics) JobProgress: {'identifier': 'manipulator_kinematics', 'progress': 'install'}
+[39.166008] (-) TimerEvent: {}
+[39.171293] (manipulator_kinematics) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics'], 'cwd': '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('AI_AGENT', 'claude-code_2-1-352_agent'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'alfarrel'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'id_ID.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF', '1'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.352'), ('CLAUDE_CODE_SESSION_ATTENDED', '1'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CLAUDE_CODE_MESSAGING_TOKEN', 'b786b4a468ca98d46357540a05727e11'), ('HOME', '/home/alfarrel'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/alfarrel/tugas_akhir/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('LATEXWORKSHOP_DOCKER_PATH', 'docker'), ('NVM_BIN', '/home/alfarrel/.nvm/versions/node/v26.13.1/bin'), ('NVM_INC', '/home/alfarrel/.nvm/versions/node/v26.13.1/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-57a960d1-1.14-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '4709'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('LATEXWORKSHOP_DOCKER_LATEX', ''), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '4984'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_CHROME', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '29604'), ('NVM_DIR', '/home/alfarrel/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alfarrel'), ('CLAUDE_CODE_EMIT_STARTUP_TIMING', '1'), ('JOURNAL_STREAM', '8:1019231'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_QUESTION_PREVIEW_FORMAT', 'markdown'), ('CLAUDE_CODE_CHILD_NOTES_DIR', '/tmp/claude-1000/-home-alfarrel-tugas-akhir-ros2-ws/c9827382-1c2c-4188-ae99-4cd454191e74/started'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alfarrel'), ('BUN_ENABLE_CRASH_REPORTING', '0'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/alfarrel/.local/bin:/home/alfarrel/.local/bin:/opt/ros/humble/bin:/home/alfarrel/.nvm/versions/node/v26.13.1/bin:/home/alfarrel/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/roxyezss-computer:@/tmp/.ICE-unix/4952,unix/roxyezss-computer:/tmp/.ICE-unix/4952'), ('INVOCATION_ID', 'be46a683c67a41638ccf5426f3d6b003'), ('VSCODE_NODE_COMPILE_CACHE_ROOT', '/usr/share/code/resources/app/node-compile-cache'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CLAUDE_EFFORT', 'medium'), ('DISPLAY', ':1'), ('CLAUDE_PID', '49322'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('CLAUDE_CODE_STARTUP_FAILURE_RESULTS', '1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', 'c9827382-1c2c-4188-ae99-4cd454191e74'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_NODE_COMPILE_CACHE_KIND', 'extension-host'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics'), ('CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS', '0'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/alfarrel/.config/Code/CachedData/661626d0e72f97806550790a98fb87116c9db825'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/alfarrel/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/alfarrel/.vscode/extensions/anthropic.claude-code-2.1.352-linux-x64/resources/native-binary/claude'), ('PYTHONPATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/build/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('CLAUDE_CODE_PERSONS_COREDUMP_FILTER', '0x33'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('MANPATH', '/home/alfarrel/.nvm/versions/node/v26.13.1/share/man:'), ('CLAUDE_CODE_MESSAGING_SOCKET', '/run/user/1000/cc-socks/49322.sock'), ('CMAKE_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble'), ('VSCODE_PID', '29604')]), 'shell': False}
+[39.180165] (manipulator_kinematics) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[39.180326] (manipulator_kinematics) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[39.180418] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/lib/manipulator_kinematics/kinematics_tool\n'}
+[39.189384] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/config/kinematics.yaml\n'}
+[39.200109] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/package_run_dependencies/manipulator_kinematics\n'}
+[39.209902] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/parent_prefix_path/manipulator_kinematics\n'}
+[39.218881] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/ament_prefix_path.sh\n'}
+[39.228388] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/ament_prefix_path.dsv\n'}
+[39.238947] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/path.sh\n'}
+[39.248681] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/path.dsv\n'}
+[39.257649] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.bash\n'}
+[39.266105] (-) TimerEvent: {}
+[39.267183] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.sh\n'}
+[39.277169] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.zsh\n'}
+[39.287763] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.dsv\n'}
+[39.296751] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/package.dsv\n'}
+[39.307285] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/packages/manipulator_kinematics\n'}
+[39.316793] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/cmake/manipulator_kinematicsConfig.cmake\n'}
+[39.326716] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/cmake/manipulator_kinematicsConfig-version.cmake\n'}
+[39.336141] (manipulator_kinematics) StdoutLine: {'line': b'-- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/package.xml\n'}
+[39.348528] (manipulator_kinematics) CommandEnded: {'returncode': 0}
+[39.366453] (-) TimerEvent: {}
+[39.371074] (manipulator_kinematics) JobEnded: {'identifier': 'manipulator_kinematics', 'rc': 0}
+[39.371930] (manipulator_twin) JobStarted: {'identifier': 'manipulator_twin'}
+[39.466558] (-) TimerEvent: {}
+[39.566723] (-) TimerEvent: {}
+[39.666884] (-) TimerEvent: {}
+[39.767058] (-) TimerEvent: {}
+[39.867250] (-) TimerEvent: {}
+[39.967402] (-) TimerEvent: {}
+[40.067561] (-) TimerEvent: {}
+[40.167709] (-) TimerEvent: {}
+[40.207039] (manipulator_twin) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/alfarrel/tugas_akhir/magang/build/manipulator_twin/build', '--no-deps', 'symlink_data'], 'cwd': '/home/alfarrel/tugas_akhir/magang/build/manipulator_twin', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('AI_AGENT', 'claude-code_2-1-352_agent'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'alfarrel'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'id_ID.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF', '1'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.352'), ('CLAUDE_CODE_SESSION_ATTENDED', '1'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics/lib:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CLAUDE_CODE_MESSAGING_TOKEN', 'b786b4a468ca98d46357540a05727e11'), ('HOME', '/home/alfarrel'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/alfarrel/tugas_akhir/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('LATEXWORKSHOP_DOCKER_PATH', 'docker'), ('NVM_BIN', '/home/alfarrel/.nvm/versions/node/v26.13.1/bin'), ('NVM_INC', '/home/alfarrel/.nvm/versions/node/v26.13.1/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-57a960d1-1.14-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '4709'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('LATEXWORKSHOP_DOCKER_LATEX', ''), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '4984'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_CHROME', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '29604'), ('NVM_DIR', '/home/alfarrel/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/alfarrel/tugas_akhir/ros2_ws/install'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alfarrel'), ('CLAUDE_CODE_EMIT_STARTUP_TIMING', '1'), ('JOURNAL_STREAM', '8:1019231'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_QUESTION_PREVIEW_FORMAT', 'markdown'), ('CLAUDE_CODE_CHILD_NOTES_DIR', '/tmp/claude-1000/-home-alfarrel-tugas-akhir-ros2-ws/c9827382-1c2c-4188-ae99-4cd454191e74/started'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alfarrel'), ('BUN_ENABLE_CRASH_REPORTING', '0'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/alfarrel/.local/bin:/home/alfarrel/.local/bin:/opt/ros/humble/bin:/home/alfarrel/.nvm/versions/node/v26.13.1/bin:/home/alfarrel/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/roxyezss-computer:@/tmp/.ICE-unix/4952,unix/roxyezss-computer:/tmp/.ICE-unix/4952'), ('INVOCATION_ID', 'be46a683c67a41638ccf5426f3d6b003'), ('VSCODE_NODE_COMPILE_CACHE_ROOT', '/usr/share/code/resources/app/node-compile-cache'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CLAUDE_EFFORT', 'medium'), ('DISPLAY', ':1'), ('CLAUDE_PID', '49322'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('CLAUDE_CODE_STARTUP_FAILURE_RESULTS', '1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', 'c9827382-1c2c-4188-ae99-4cd454191e74'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_NODE_COMPILE_CACHE_KIND', 'extension-host'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alfarrel/tugas_akhir/magang/build/manipulator_twin'), ('CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS', '0'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/alfarrel/.config/Code/CachedData/661626d0e72f97806550790a98fb87116c9db825'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/alfarrel/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/alfarrel/.vscode/extensions/anthropic.claude-code-2.1.352-linux-x64/resources/native-binary/claude'), ('PYTHONPATH', '/home/alfarrel/tugas_akhir/magang/build/manipulator_twin/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces/local/lib/python3.10/dist-packages:/home/alfarrel/tugas_akhir/ros2_ws/build/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('CLAUDE_CODE_PERSONS_COREDUMP_FILTER', '0x33'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('MANPATH', '/home/alfarrel/.nvm/versions/node/v26.13.1/share/man:'), ('CLAUDE_CODE_MESSAGING_SOCKET', '/run/user/1000/cc-socks/49322.sock'), ('CMAKE_PREFIX_PATH', '/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics:/home/alfarrel/tugas_akhir/ros2_ws/install/sfm_planner:/home/alfarrel/tugas_akhir/ros2_ws/install/object_detector:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin_cpp:/home/alfarrel/tugas_akhir/ros2_ws/install/twin_interfaces:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_pro_gripper_moveit:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_dynamics:/home/alfarrel/tugas_akhir/ros2_ws/install/dynamixel_hardware_interface'), ('VSCODE_PID', '29604')]), 'shell': False}
+[40.267820] (-) TimerEvent: {}
+[40.368031] (-) TimerEvent: {}
+[40.442931] (manipulator_twin) StdoutLine: {'line': b'running develop\n'}
+[40.468126] (-) TimerEvent: {}
+[40.568300] (-) TimerEvent: {}
+[40.587079] (manipulator_twin) StdoutLine: {'line': b'running egg_info\n'}
+[40.587237] (manipulator_twin) StdoutLine: {'line': b'creating manipulator_twin.egg-info\n'}
+[40.587414] (manipulator_twin) StdoutLine: {'line': b'writing manipulator_twin.egg-info/PKG-INFO\n'}
+[40.587563] (manipulator_twin) StdoutLine: {'line': b'writing dependency_links to manipulator_twin.egg-info/dependency_links.txt\n'}
+[40.587622] (manipulator_twin) StdoutLine: {'line': b'writing entry points to manipulator_twin.egg-info/entry_points.txt\n'}
+[40.587744] (manipulator_twin) StdoutLine: {'line': b'writing requirements to manipulator_twin.egg-info/requires.txt\n'}
+[40.587795] (manipulator_twin) StdoutLine: {'line': b'writing top-level names to manipulator_twin.egg-info/top_level.txt\n'}
+[40.587919] (manipulator_twin) StdoutLine: {'line': b"writing manifest file 'manipulator_twin.egg-info/SOURCES.txt'\n"}
+[40.589279] (manipulator_twin) StdoutLine: {'line': b"reading manifest file 'manipulator_twin.egg-info/SOURCES.txt'\n"}
+[40.589738] (manipulator_twin) StdoutLine: {'line': b"writing manifest file 'manipulator_twin.egg-info/SOURCES.txt'\n"}
+[40.590804] (manipulator_twin) StdoutLine: {'line': b'running build_ext\n'}
+[40.591007] (manipulator_twin) StdoutLine: {'line': b'Creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/python3.10/site-packages/manipulator-twin.egg-link (link to .)\n'}
+[40.591545] (manipulator_twin) StdoutLine: {'line': b'Installing twin_bridge script to /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/manipulator_twin\n'}
+[40.591719] (manipulator_twin) StdoutLine: {'line': b'Installing twin_gui script to /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/manipulator_twin\n'}
+[40.591827] (manipulator_twin) StdoutLine: {'line': b'\n'}
+[40.591934] (manipulator_twin) StdoutLine: {'line': b'Installed /home/alfarrel/tugas_akhir/magang/build/manipulator_twin\n'}
+[40.592063] (manipulator_twin) StdoutLine: {'line': b'running symlink_data\n'}
+[40.592126] (manipulator_twin) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index\n'}
+[40.592249] (manipulator_twin) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index\n'}
+[40.592295] (manipulator_twin) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index/packages\n'}
+[40.592336] (manipulator_twin) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/resource/manipulator_twin -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index/packages\n'}
+[40.592443] (manipulator_twin) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/package.xml -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin\n'}
+[40.592495] (manipulator_twin) StdoutLine: {'line': b'creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch\n'}
+[40.592537] (manipulator_twin) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/launch/gui.launch.py -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch\n'}
+[40.592577] (manipulator_twin) StdoutLine: {'line': b'symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/launch/twin_bringup.launch.py -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch\n'}
+[40.619759] (manipulator_twin) CommandEnded: {'returncode': 0}
+[40.627097] (manipulator_twin) JobEnded: {'identifier': 'manipulator_twin', 'rc': 0}
+[40.627793] (-) EventReactorShutdown: {}

@@ -1,0 +1,151 @@
+[0.091s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--executor', 'sequential', '--packages-select', 'Manipulator_Pro_Gripper_Parent_description', 'manipulator_twin']
+[0.092s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='sequential', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['Manipulator_Pro_Gripper_Parent_description', 'manipulator_twin'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x784d3f3619c0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x784d3f3613c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x784d3f3613c0>>)
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.239s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/alfarrel/tugas_akhir/magang'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/Manipulator_Pro_Gripper_Parent_description) by extension 'ros'
+[0.254s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Manipulator_Pro_Gripper_Parent_description' with type 'ros.ament_python' and name 'Manipulator_Pro_Gripper_Parent_description'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_kinematics) by extension 'ros'
+[0.255s] DEBUG:colcon.colcon_core.package_identification:Package 'src/manipulator_kinematics' with type 'ros.ament_cmake' and name 'manipulator_kinematics'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extension 'colcon_meta'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extensions ['ros']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/manipulator_twin) by extension 'ros'
+[0.256s] DEBUG:colcon.colcon_core.package_identification:Package 'src/manipulator_twin' with type 'ros.ament_python' and name 'manipulator_twin'
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.285s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'manipulator_kinematics' in 'src/manipulator_kinematics'
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.287s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/alfarrel/tugas_akhir/ros2_ws/install
+[0.288s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 369 installed packages in /opt/ros/humble
+[0.290s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.336s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'Manipulator_Pro_Gripper_Parent_description' is in: /home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding Manipulator_Pro_Gripper_Parent_description
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'cmake_target' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'Manipulator_Pro_Gripper_Parent_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.338s] DEBUG:colcon.colcon_core.verb:Building package 'Manipulator_Pro_Gripper_Parent_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description', 'merge_install': False, 'path': '/home/alfarrel/tugas_akhir/magang/src/Manipulator_Pro_Gripper_Parent_description', 'symlink_install': True, 'test_result_base': None}
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'cmake_target' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'cmake_clean_cache' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'cmake_clean_first' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'cmake_force_configure' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'ament_cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'catkin_cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'manipulator_twin' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.338s] DEBUG:colcon.colcon_core.verb:Building package 'manipulator_twin' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/alfarrel/tugas_akhir/magang/build/manipulator_twin', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/alfarrel/tugas_akhir/magang/install/manipulator_twin', 'merge_install': False, 'path': '/home/alfarrel/tugas_akhir/magang/src/manipulator_twin', 'symlink_install': True, 'test_result_base': None}
+[0.338s] INFO:colcon.colcon_core.executor:Executing jobs using 'sequential' executor
+[0.340s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'Manipulator_Pro_Gripper_Parent_description'
+[0.340s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/alfarrel/tugas_akhir/magang/src/Manipulator_Pro_Gripper_Parent_description' with build type 'ament_python'
+[0.340s] Level 1:colcon.colcon_core.shell:create_environment_hook('Manipulator_Pro_Gripper_Parent_description', 'ament_prefix_path')
+[0.342s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/hook/ament_prefix_path.ps1'
+[0.343s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/hook/ament_prefix_path.dsv'
+[0.343s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/share/Manipulator_Pro_Gripper_Parent_description/hook/ament_prefix_path.sh'
+[0.344s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.344s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.577s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/alfarrel/tugas_akhir/magang/src/Manipulator_Pro_Gripper_Parent_description'
+[0.577s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.577s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.871s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: install_headers, install_data, symlink_data, update_catalog, install_egg_info, egg_info, install, init_catalog, build, bdist, develop, sdist, clean, bdist_rpm, setopt, install_lib, extract_messages, register, build_py, test, build_clib, upload_docs, check, dist_info, upload, bdist_egg, compile_catalog, install_scripts, build_ext, bdist_dumb, rotate, saveopts, alias, build_scripts, easy_install
+[1.090s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --zip-ok, --site-dirs, --script-dir, --version, --exclude-scripts, --index-url, --prefix, --record, --no-user-cfg, --upgrade, --build-directory, --dry-run, --always-copy, --optimize, --install-dir, --no-deps, --multi-version, --always-unzip, --install-layout, --force-installation-into-system-dir, --uninstall, --editable, --egg-path, --quiet, --help, --user, --allow-hosts, --local-snapshots-ok, --find-links, --no-find-links, --verbose
+[1.094s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description': PYTHONPATH=/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/build --no-deps symlink_data
+[1.446s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'Manipulator_Pro_Gripper_Parent_description' finished with '1'
+[1.447s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description' returned '1': PYTHONPATH=/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/build --no-deps symlink_data
+[1.447s] DEBUG:colcon.colcon_core.executor.sequential:closing loop
+[1.448s] DEBUG:colcon.colcon_core.executor.sequential:loop closed
+[1.448s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.458s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.458s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.458s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.478s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.478s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/alfarrel/tugas_akhir/magang/install/local_setup.ps1'
+[1.480s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/alfarrel/tugas_akhir/magang/install/_local_setup_util_ps1.py'
+[1.483s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/alfarrel/tugas_akhir/magang/install/setup.ps1'
+[1.485s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/alfarrel/tugas_akhir/magang/install/local_setup.sh'
+[1.486s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/alfarrel/tugas_akhir/magang/install/_local_setup_util_sh.py'
+[1.487s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/alfarrel/tugas_akhir/magang/install/setup.sh'
+[1.488s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/alfarrel/tugas_akhir/magang/install/local_setup.bash'
+[1.488s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/alfarrel/tugas_akhir/magang/install/setup.bash'
+[1.489s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/alfarrel/tugas_akhir/magang/install/local_setup.zsh'
+[1.489s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/alfarrel/tugas_akhir/magang/install/setup.zsh'

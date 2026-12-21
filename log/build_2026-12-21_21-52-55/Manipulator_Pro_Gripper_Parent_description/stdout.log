@@ -1,0 +1,14 @@
+running develop
+running egg_info
+writing Manipulator_Pro_Gripper_Parent_description.egg-info/PKG-INFO
+writing dependency_links to Manipulator_Pro_Gripper_Parent_description.egg-info/dependency_links.txt
+writing entry points to Manipulator_Pro_Gripper_Parent_description.egg-info/entry_points.txt
+writing requirements to Manipulator_Pro_Gripper_Parent_description.egg-info/requires.txt
+writing top-level names to Manipulator_Pro_Gripper_Parent_description.egg-info/top_level.txt
+reading manifest file 'Manipulator_Pro_Gripper_Parent_description.egg-info/SOURCES.txt'
+writing manifest file 'Manipulator_Pro_Gripper_Parent_description.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages/Manipulator-Pro-Gripper-Parent-description.egg-link (link to .)
+
+Installed /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description
+running symlink_data

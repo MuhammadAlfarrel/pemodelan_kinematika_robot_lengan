@@ -1,0 +1,4 @@
+[console_scripts]
+twin_bridge = manipulator_twin.twin_bridge:main
+twin_gui = manipulator_twin.gui.main_window:main
+

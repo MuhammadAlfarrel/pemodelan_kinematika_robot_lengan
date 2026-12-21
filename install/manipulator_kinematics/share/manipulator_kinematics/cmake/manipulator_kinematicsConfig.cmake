@@ -1,0 +1,1 @@
+/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/ament_cmake_core/manipulator_kinematicsConfig.cmake

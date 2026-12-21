@@ -1,0 +1,17 @@
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/lib/manipulator_kinematics/kinematics_tool
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/config/kinematics.yaml
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/package_run_dependencies/manipulator_kinematics
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/parent_prefix_path/manipulator_kinematics
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/ament_prefix_path.sh
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/ament_prefix_path.dsv
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/path.sh
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/path.dsv
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.bash
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.sh
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.zsh
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.dsv
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/package.dsv
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/packages/manipulator_kinematics
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/cmake/manipulator_kinematicsConfig.cmake
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/cmake/manipulator_kinematicsConfig-version.cmake
+/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/package.xml

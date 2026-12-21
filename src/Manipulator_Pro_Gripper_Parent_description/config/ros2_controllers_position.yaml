@@ -1,0 +1,51 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    use_sim_time: false
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+# Semua joint memakai interface POSITION. Servo H54-100 (Position Mode) atau mock, tergantung mode:
+#   sim = semua mock, hybrid = Rev 6/7 servo asli, real = 6 servo lengan. Gripper (Rev 17/18) selalu mock.
+arm_controller:
+  ros__parameters:
+    joints:
+      - "Revolute 6"
+      - "Revolute 7"
+      - "Revolute 8"
+      - "Revolute 9"
+      - "Revolute 10"
+      - "Revolute 19"
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_partial_joints_goal: false
+    # Trajectory baru disambung dari perintah terakhir (posisi+kecepatan), BUKAN dari feedback.
+    open_loop_control: true
+    constraints:
+      stopped_velocity_tolerance: 0.05
+      goal_time: 5.0
+      # Rev 6/7 servo asli: toleransi lintasan lebih longgar (pengaman terakhir).
+      "Revolute 6": {trajectory: 0.2, goal: 0.03}
+      "Revolute 7": {trajectory: 0.2, goal: 0.03}
+      "Revolute 8": {trajectory: 0.1, goal: 0.03}
+      "Revolute 9": {trajectory: 0.1, goal: 0.03}
+      "Revolute 10": {trajectory: 0.1, goal: 0.03}
+      "Revolute 19": {trajectory: 0.1, goal: 0.03}
+
+gripper_controller:
+  ros__parameters:
+    joints: ["Revolute 17", "Revolute 18"]
+    command_interfaces: [position]
+    state_interfaces: [position, velocity]
+    constraints:
+      stopped_velocity_tolerance: 0.05
+      goal_time: 5.0
+      "Revolute 17": {trajectory: 0.1, goal: 0.01}
+      "Revolute 18": {trajectory: 0.1, goal: 0.01}

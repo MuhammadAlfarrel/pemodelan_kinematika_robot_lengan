@@ -1,0 +1,31 @@
+kinematics_tool:
+  ros__parameters:
+    root_link: "world"
+    tip_link: "gripper_base_1"
+    # Daftar sendi yang dikirim diambil OTOMATIS dari controller (topic controller_state):
+    # sendi di luar lengan (mis. jari) ditahan di posisi sekarang. Dua parameter di bawah
+    # hanya dipakai kalau controller_state belum diterima.
+    controller_state_topic: "/arm_controller/controller_state"
+    include_hold_joints: false
+    hold_joints: ["Revolute 17", "Revolute 18"]
+    action_name: "/arm_controller/follow_joint_trajectory"
+
+    angle_unit: "deg"          # satuan input /kin/fk_cmd (terminal): deg atau rad
+    ik_mode: "tool_down"       # untuk /kin/ik_goal (terminal): tool_down | position_only
+    dry_run: false             # true = hitung saja, robot tidak digerakkan
+    ik_max_solutions: 16       # jumlah pilihan solusi IK untuk GUI
+    ik_seeds: 32               # jumlah seed untuk mode posisi saja dan full-pose
+    ik_seeds_per_yaw: 8        # seed per sudut yaw (8 yaw = 64 percobaan pada mode tool_down)
+
+    joint_speed: 0.5           # rad/s, menentukan durasi gerak
+    min_move_time: 2.0         # s
+    settle_time: 1.0           # s, jeda sebelum verifikasi
+
+    # End effector (TCP) = ujung jari paling ujung dikurangi 1.5 cm sepanjang sumbu pendekatan
+    # (+Z gripper_base_1), diukur dari file STL pada posisi semua sendi = 0.
+    # Kalibrasi TCP: offset sumbu +Z gripper dinaikkan 1.2 mm untuk koreksi posisi Z.
+    gripper_tip_z: 0.1211
+    tcp_setback: 0.015
+
+    position_tolerance_mm: 5.0
+    orientation_tolerance_deg: 3.0

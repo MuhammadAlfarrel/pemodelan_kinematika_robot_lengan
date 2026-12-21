@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+launch/gui.launch.py
+launch/twin_bringup.launch.py
+manipulator_twin/__init__.py
+manipulator_twin/twin_bridge.py
+manipulator_twin.egg-info/PKG-INFO
+manipulator_twin.egg-info/SOURCES.txt
+manipulator_twin.egg-info/dependency_links.txt
+manipulator_twin.egg-info/entry_points.txt
+manipulator_twin.egg-info/requires.txt
+manipulator_twin.egg-info/top_level.txt
+manipulator_twin.egg-info/zip-safe
+manipulator_twin/gui/__init__.py
+manipulator_twin/gui/main_window.py
+resource/manipulator_twin

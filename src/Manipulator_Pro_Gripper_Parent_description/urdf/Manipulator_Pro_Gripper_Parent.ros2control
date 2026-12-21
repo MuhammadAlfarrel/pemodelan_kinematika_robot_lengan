@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<robot name="Manipulator_Pro_Gripper_Parent" xmlns:xacro="http://www.ros.org/wiki/xacro" >
+  <!-- Gazebo = CERMIN robot master (digital twin), terisolasi di namespace /sim.
+       Semua joint diperintah POSISI oleh twin_bridge dari /joint_states master. -->
+  <gazebo>
+    <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>$(find Manipulator_Pro_Gripper_Parent_description)/config/ros2_controllers_mirror.yaml</parameters>
+      <ros>
+        <namespace>/sim</namespace>
+      </ros>
+    </plugin>
+  </gazebo>
+
+  <xacro:macro name="gz_joint" params="name">
+    <joint name="${name}">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+  </xacro:macro>
+
+  <ros2_control name="GazeboSimSystem" type="system">
+    <hardware>
+      <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+    </hardware>
+
+    <xacro:gz_joint name="Revolute 6"/>
+    <xacro:gz_joint name="Revolute 7"/>
+    <xacro:gz_joint name="Revolute 8"/>
+    <xacro:gz_joint name="Revolute 9"/>
+    <xacro:gz_joint name="Revolute 10"/>
+    <xacro:gz_joint name="Revolute 19"/>
+    <xacro:gz_joint name="Revolute 18"/>
+    <xacro:gz_joint name="Revolute 17"/>
+  </ros2_control>
+</robot>

@@ -1,0 +1,28 @@
+[0.837s] Invoking command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_twin': AMENT_PREFIX_PATH=/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics:${CMAKE_PREFIX_PATH} PYTHONPATH=/home/alfarrel/tugas_akhir/magang/build/manipulator_twin/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/build --no-deps symlink_data
+[1.071s] running develop
+[1.215s] running egg_info
+[1.215s] creating manipulator_twin.egg-info
+[1.216s] writing manipulator_twin.egg-info/PKG-INFO
+[1.216s] writing dependency_links to manipulator_twin.egg-info/dependency_links.txt
+[1.216s] writing entry points to manipulator_twin.egg-info/entry_points.txt
+[1.216s] writing requirements to manipulator_twin.egg-info/requires.txt
+[1.216s] writing top-level names to manipulator_twin.egg-info/top_level.txt
+[1.216s] writing manifest file 'manipulator_twin.egg-info/SOURCES.txt'
+[1.217s] reading manifest file 'manipulator_twin.egg-info/SOURCES.txt'
+[1.218s] writing manifest file 'manipulator_twin.egg-info/SOURCES.txt'
+[1.219s] running build_ext
+[1.219s] Creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/python3.10/site-packages/manipulator-twin.egg-link (link to .)
+[1.220s] Installing twin_bridge script to /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/manipulator_twin
+[1.220s] Installing twin_gui script to /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/manipulator_twin
+[1.220s] 
+[1.220s] Installed /home/alfarrel/tugas_akhir/magang/build/manipulator_twin
+[1.220s] running symlink_data
+[1.220s] creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index
+[1.220s] creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index
+[1.220s] creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index/packages
+[1.220s] symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/resource/manipulator_twin -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index/packages
+[1.221s] symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/package.xml -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin
+[1.221s] creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch
+[1.221s] symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/launch/gui.launch.py -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch
+[1.221s] symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/launch/twin_bringup.launch.py -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch
+[1.249s] Invoked command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_twin' returned '0': AMENT_PREFIX_PATH=/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics:${CMAKE_PREFIX_PATH} PYTHONPATH=/home/alfarrel/tugas_akhir/magang/build/manipulator_twin/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/python3.10/site-packages:/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/build --no-deps symlink_data

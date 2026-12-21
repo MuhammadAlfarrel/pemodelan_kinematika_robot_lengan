@@ -1,0 +1,162 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="blok-sim" name="Gambar 3.27 Blok Simulasi Penuh">
+    <mxGraphModel dx="1000" dy="1200" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="680" pageHeight="1130" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ===================== ROS 2 MASTER (atas) ===================== -->
+        <mxCell id="A" parent="1" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;arcSize=3;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=4;fontSize=13;" value="&lt;b&gt;ROS 2 · master&lt;/b&gt;" vertex="1">
+          <mxGeometry x="20" y="20" width="620" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="gui" parent="A" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=13;" value="&lt;b&gt;twin_gui&lt;/b&gt; (25 Hz)&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;GUI tab Forward / Inverse Kinematics&lt;/font&gt;" vertex="1">
+          <mxGeometry x="20" y="35" width="240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="kt" parent="A" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=13;" value="&lt;b&gt;kinematics_tool&lt;/b&gt; (10 Hz)&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;FK, IK (DLS), trajectory minimum-jerk, verifikasi hasil&lt;/font&gt;" vertex="1">
+          <mxGeometry x="20" y="160" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rsp" parent="A" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.5;fontSize=13;" value="&lt;b&gt;robot_state_publisher&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;/robot_description, /tf, /tf_static&lt;/font&gt;" vertex="1">
+          <mxGeometry x="360" y="160" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CM" parent="A" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;arcSize=4;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=2;fontSize=13;" value="&lt;b&gt;ros2_control_node&lt;/b&gt; · /controller_manager (100 Hz)" vertex="1">
+          <mxGeometry x="20" y="280" width="580" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="arm" parent="CM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;" value="&lt;b&gt;arm_controller&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;JointTrajectoryController&lt;br&gt;Revolute 6, 7, 8, 9, 10, 19&lt;/font&gt;" vertex="1">
+          <mxGeometry x="15" y="35" width="175" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="grip" parent="CM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;" value="&lt;b&gt;gripper_controller&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Revolute 17, 18&lt;/font&gt;" vertex="1">
+          <mxGeometry x="202" y="35" width="175" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="jsb" parent="CM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;" value="&lt;b&gt;joint_state_broadcaster&lt;/b&gt;" vertex="1">
+          <mxGeometry x="390" y="35" width="175" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="mock" parent="CM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontSize=12;" value="&lt;b&gt;Hardware interface mock&lt;/b&gt; (HybridMockSystem)&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;8 joint (6 lengan + 2 gripper), calculate_dynamics = false, state = command&lt;/font&gt;" vertex="1">
+          <mxGeometry x="15" y="145" width="550" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== TWIN BRIDGE (tengah) ===================== -->
+        <mxCell id="tb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=13;" value="&lt;b&gt;twin_bridge&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;menyalin posisi master ke Gazebo&lt;br&gt;/twin/status, /twin/sync_error&lt;/font&gt;" vertex="1">
+          <mxGeometry x="380" y="555" width="240" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== GAZEBO /sim (bawah) ===================== -->
+        <mxCell id="B" parent="1" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;arcSize=3;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=4;fontSize=13;" value="&lt;b&gt;Gazebo Sim · namespace /sim&lt;/b&gt; (jam simulasi)" vertex="1">
+          <mxGeometry x="20" y="650" width="620" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="clock" parent="B" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=1.5;fontSize=13;" value="&lt;b&gt;clock_bridge&lt;/b&gt; (ros_gz_bridge)&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;/clock Gazebo → ROS untuk node di /sim&lt;/font&gt;" vertex="1">
+          <mxGeometry x="20" y="35" width="280" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="srsp" parent="B" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=1.5;fontSize=13;" value="&lt;b&gt;/sim/robot_state_publisher&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;/sim/robot_description, /sim/tf, /sim/tf_static&lt;/font&gt;" vertex="1">
+          <mxGeometry x="20" y="105" width="280" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="spawn" parent="B" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=1.5;fontSize=13;" value="&lt;b&gt;ros_gz_sim create&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;spawn model manipulator_pro (z = 0)&lt;/font&gt;" vertex="1">
+          <mxGeometry x="20" y="185" width="280" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="gz" parent="B" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;arcSize=4;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;verticalAlign=middle;align=left;spacingLeft=12;spacingRight=300;fontSize=13;" value="&lt;b&gt;gz sim&lt;/b&gt; (empty.sdf)&lt;br&gt;model manipulator_pro&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;plugin gz_ros2_control →&lt;br&gt;/sim/controller_manager&lt;/font&gt;" vertex="1">
+          <mxGeometry x="20" y="265" width="580" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="tf" parent="gz" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;" value="&lt;b&gt;twin_follower&lt;/b&gt; (1000 Hz)&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;JointGroupPositionController, 8 joint&lt;/font&gt;" vertex="1">
+          <mxGeometry x="300" y="15" width="265" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="sjsb" parent="gz" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;" value="&lt;b&gt;joint_state_broadcaster&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;menerbitkan /sim/joint_states&lt;/font&gt;" vertex="1">
+          <mxGeometry x="300" y="90" width="265" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== PANAH ===================== -->
+        <!-- GUI <-> kinematics_tool (vertikal) -->
+        <mxCell id="e1" edge="1" parent="1" source="gui" target="kt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;align=right;" value="/kin/fk_query&lt;br&gt;/kin/ik_query&lt;br&gt;/kin/move_joints">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-45" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="kt" target="gui" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.7;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;align=left;" value="/kin/fk_result, /kin/ik_solutions&lt;br&gt;/kin/tcp_actual, /kin/status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- robot_state_publisher -> gui / kt -->
+        <mxCell id="e3" edge="1" parent="1" source="rsp" target="gui" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="/robot_description">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-40" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="rsp" target="kt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="/robot_description&lt;br&gt;/tf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- kinematics_tool -> arm_controller (vertikal) -->
+        <mxCell id="e5" edge="1" parent="1" source="kt" target="arm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.4;exitY=1;exitDx=0;exitDy=0;entryX=0.47;entryY=0;entryDx=0;entryDy=0;" value="FollowJointTrajectory (action)&lt;br&gt;/arm_controller/follow_joint_trajectory">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- antarmuka internal ros2_control -->
+        <mxCell id="e6" edge="1" parent="1" source="arm" target="mock" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#b85450;dashed=1;fontSize=11;labelBackgroundColor=#fff2cc;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.157;entryY=0;entryDx=0;entryDy=0;" value="command&lt;br&gt;position">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="grip" target="mock" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#b85450;dashed=1;fontSize=11;labelBackgroundColor=#fff2cc;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.498;entryY=0;entryDx=0;entryDy=0;" value="command&lt;br&gt;position">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="mock" target="jsb" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#b85450;dashed=1;fontSize=11;labelBackgroundColor=#fff2cc;exitX=0.836;exitY=0;exitDx=0;exitDy=0;entryX=0.49;entryY=1;entryDx=0;entryDy=0;" value="state position,&lt;br&gt;velocity">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- /joint_states ke atas -->
+        <mxCell id="e9" edge="1" parent="1" source="jsb" target="kt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.3;exitY=0;exitDx=0;exitDy=0;entryX=0.8;entryY=1;entryDx=0;entryDy=0;" value="/joint_states">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="482" y="258" />
+              <mxPoint x="232" y="258" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="jsb" target="rsp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.754;entryY=1;entryDx=0;entryDy=0;" value="/joint_states">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- /joint_states ke twin_bridge (lewat sisi kanan, turun) -->
+        <mxCell id="e11" edge="1" parent="1" source="jsb" target="tb" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" value="/joint_states">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="362" />
+              <mxPoint x="630" y="540" />
+              <mxPoint x="560" y="540" />
+            </Array>
+            <mxPoint x="0" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- twin_bridge <-> Gazebo (vertikal) -->
+        <mxCell id="e12" edge="1" parent="1" source="tb" target="tf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.4226;entryY=0;entryDx=0;entryDy=0;" value="/sim/twin_follower/commands">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="sjsb" target="tb" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#666666;dashed=1;dashPattern=6 4;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" value="/sim/joint_states">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="1037" />
+              <mxPoint x="630" y="640" />
+              <mxPoint x="560" y="640" />
+            </Array>
+            <mxPoint x="0" y="40" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- spawn (vertikal) -->
+        <mxCell id="e14" edge="1" parent="1" source="srsp" target="spawn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;align=left;" value="/sim/robot_description">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="65" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="spawn" target="gz" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.2414;entryY=0;entryDx=0;entryDy=0;align=left;" value="spawn model">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

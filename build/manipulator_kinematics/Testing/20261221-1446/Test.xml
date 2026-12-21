@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20261221-1446-Experimental"
+	Name="roxyezss-computer"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="11.4.0"
+	OSName="Linux"
+	Hostname="roxyezss-computer"
+	OSRelease="6.8.0-149-generic"
+	OSVersion="#149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC "
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="25"
+	ModelID="80"
+	ProcessorCacheSize="512"
+	NumberOfLogicalCPU="12"
+	NumberOfPhysicalCPU="6"
+	TotalVirtualMemory="3905"
+	TotalPhysicalMemory="15412"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="2877.95"
+	>
+	<Testing>
+		<StartDateTime>Dec 21 21:46 WIB</StartDateTime>
+		<StartTestTime>1797864399</StartTestTime>
+		<TestList>
+			<Test>./test_chain_kinematics</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>test_chain_kinematics</Name>
+			<Path>.</Path>
+			<FullName>./test_chain_kinematics</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml" "--package-name" "manipulator_kinematics" "--output-file" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/ament_cmake_gtest/test_chain_kinematics.txt" "--command" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_chain_kinematics" "--gtest_output=xml:/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0948981</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml" "--package-name" "manipulator_kinematics" "--output-file" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/ament_cmake_gtest/test_chain_kinematics.txt" "--command" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_chain_kinematics" "--gtest_output=xml:/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics':
+ - /home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_chain_kinematics --gtest_output=xml:/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from ChainKinematics
+[ RUN      ] ChainKinematics.ForwardZeroPose
+[       OK ] ChainKinematics.ForwardZeroPose (0 ms)
+[ RUN      ] ChainKinematics.ForwardReferencePose
+[       OK ] ChainKinematics.ForwardReferencePose (1 ms)
+[ RUN      ] ChainKinematics.JacobianMatchesFiniteDifference
+[       OK ] ChainKinematics.JacobianMatchesFiniteDifference (0 ms)
+[ RUN      ] ChainKinematics.IkRoundTripPositionOnly
+[       OK ] ChainKinematics.IkRoundTripPositionOnly (5 ms)
+[ RUN      ] ChainKinematics.IkToolDownReachablePoint
+[       OK ] ChainKinematics.IkToolDownReachablePoint (0 ms)
+[ RUN      ] ChainKinematics.IkUnreachablePointFails
+[       OK ] ChainKinematics.IkUnreachablePointFails (8 ms)
+[ RUN      ] ChainKinematics.IkFullPoseHonoursYaw
+[       OK ] ChainKinematics.IkFullPoseHonoursYaw (1 ms)
+[ RUN      ] ChainKinematics.InverseAllGivesDistinctValidSolutions
+[       OK ] ChainKinematics.InverseAllGivesDistinctValidSolutions (10 ms)
+[ RUN      ] ChainKinematics.InverseAllPositionOnlyReturnsRequestedCandidates
+[       OK ] ChainKinematics.InverseAllPositionOnlyReturnsRequestedCandidates (4 ms)
+[ RUN      ] ChainKinematics.TcpOffsetMovesAlongApproachAxis
+[       OK ] ChainKinematics.TcpOffsetMovesAlongApproachAxis (0 ms)
+[----------] 10 tests from ChainKinematics (29 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (29 ms total)
+[  PASSED  ] 10 tests.
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml'
+-- run_test.py: verify result file '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>gtest</Label>
+			</Labels>
+		</Test>
+		<EndDateTime>Dec 21 21:46 WIB</EndDateTime>
+		<EndTestTime>1797864399</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

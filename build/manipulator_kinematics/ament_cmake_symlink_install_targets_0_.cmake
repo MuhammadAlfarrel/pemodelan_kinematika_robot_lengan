@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/kinematics_tool" "TARGETS" "kinematics_tool" "DESTINATION" "lib/manipulator_kinematics")

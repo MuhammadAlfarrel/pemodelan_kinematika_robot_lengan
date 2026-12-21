@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<robot name="Manipulator_Pro_Gripper_Parent" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Joint yang belum punya servo: dihitung komputer (mock), diperintah POSISI. -->
+  <xacro:macro name="mock_joint" params="joint_name">
+    <joint name="${joint_name}">
+      <command_interface name="position"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+    </joint>
+  </xacro:macro>
+
+  <ros2_control name="HybridMockSystem" type="system">
+    <hardware>
+      <plugin>mock_components/GenericSystem</plugin>
+      <param name="calculate_dynamics">false</param>
+    </hardware>
+
+    <!-- Joint lengan ke-n jadi mock bila belum dipegang servo (hardware_joint_count < n).
+         sim = 0 servo, hybrid = 2 servo, real = 6 servo. Gripper selalu mock (belum ada servo). -->
+    <xacro:property name="hw_count" value="${int(hardware_joint_count_value)}"/>
+    <xacro:if value="${hw_count &lt; 2}">
+      <xacro:mock_joint joint_name="Revolute 6"/>
+      <xacro:mock_joint joint_name="Revolute 7"/>
+    </xacro:if>
+    <xacro:if value="${hw_count &lt; 3}"><xacro:mock_joint joint_name="Revolute 8"/></xacro:if>
+    <xacro:if value="${hw_count &lt; 4}"><xacro:mock_joint joint_name="Revolute 9"/></xacro:if>
+    <xacro:if value="${hw_count &lt; 5}"><xacro:mock_joint joint_name="Revolute 10"/></xacro:if>
+    <xacro:if value="${hw_count &lt; 6}"><xacro:mock_joint joint_name="Revolute 19"/></xacro:if>
+    <xacro:mock_joint joint_name="Revolute 17"/>
+    <xacro:mock_joint joint_name="Revolute 18"/>
+  </ros2_control>
+</robot>

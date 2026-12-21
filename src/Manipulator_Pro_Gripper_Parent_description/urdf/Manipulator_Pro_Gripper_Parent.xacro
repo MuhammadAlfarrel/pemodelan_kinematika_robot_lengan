@@ -1,0 +1,299 @@
+<?xml version="1.0" ?>
+<robot name="Manipulator_Pro_Gripper_Parent" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<link name="world"/>
+
+<!-- Joint untuk membaut robot ke lantai -->
+<joint name="world_fixed_joint" type="fixed">
+  <parent link="world"/>
+  <child link="base_link"/> <!-- Ganti base_link jika nama link paling bawahmu berbeda -->
+  <origin xyz="-0.000098 0.027365 -0.036704" rpy="0 0 0"/>
+</joint>
+
+<xacro:include filename="$(find Manipulator_Pro_Gripper_Parent_description)/urdf/materials.xacro" />
+<!-- Membuat argumen saklar otomatis (default: mati) -->
+<xacro:arg name="use_gazebo" default="false" />
+
+<!-- Logika: HANYA muat file Gazebo jika saklar dinyalakan -->
+<xacro:if value="$(arg use_gazebo)">
+ 
+  <xacro:include filename="$(find Manipulator_Pro_Gripper_Parent_description)/urdf/Manipulator_Pro_Gripper_Parent.ros2control" />
+  <xacro:include filename="$(find Manipulator_Pro_Gripper_Parent_description)/urdf/Manipulator_Pro_Gripper_Parent.gazebo" />
+</xacro:if>
+
+<!-- Saklar Real Hardware Dynamixel -->
+<xacro:arg name="use_hardware" default="false" />
+<xacro:arg name="hardware_joint_count" default="2" />
+<xacro:arg name="use_hybrid_mock" default="false" />
+
+<xacro:if value="$(arg use_hardware)">
+  <xacro:include filename="$(find Manipulator_Pro_Gripper_Parent_description)/urdf/Manipulator_Pro_Gripper_Parent.dynamixel.xacro" />
+  <xacro:if value="$(arg use_hybrid_mock)">
+    <xacro:include filename="$(find Manipulator_Pro_Gripper_Parent_description)/urdf/Manipulator_Pro_Gripper_Parent.hybrid_mock.xacro" />
+  </xacro:if>
+</xacro:if>
+
+<link name="base_link">
+  <inertial>
+    <origin xyz="3.0135129602169805e-16 -0.027305772884782573 0.1076892208854284" rpy="0 0 0"/>
+    <mass value="4.813443602422782"/>
+    <inertia ixx="0.025364" iyy="0.025387" izz="0.022851" ixy="0.0" iyz="-1.1e-05" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="base_link_upper_1">
+  <inertial>
+    <origin xyz="-1.1511751202860892e-14 0.0011803151333521396 0.030721698916903767" rpy="0 0 0"/>
+    <mass value="0.996461923475602"/>
+    <inertia ixx="0.001551" iyy="0.000523" izz="0.001527" ixy="-0.0" iyz="7e-06" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.0 0.027265 -0.200704" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/base_link_upper_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.0 0.027265 -0.200704" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/base_link_upper_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="arm_link_1_1">
+  <inertial>
+    <origin xyz="0.014251614702466277 -0.06855244145627706 0.1794190585693056" rpy="0 0 0"/>
+    <mass value="1.6306867103183198"/>
+    <inertia ixx="0.018129" iyy="0.016944" izz="0.002978" ixy="5.5e-05" iyz="0.000481" ixz="-0.001948"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.0 -0.041735 -0.233704" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/arm_link_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.0 -0.041735 -0.233704" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/arm_link_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="arm_link_2_1">
+  <inertial>
+    <origin xyz="-0.02997519775604874 -0.05669456846247076 0.13086782190992846" rpy="0 0 0"/>
+    <mass value="1.3016356338465938"/>
+    <inertia ixx="0.004365" iyy="0.004146" izz="0.001031" ixy="-7e-06" iyz="4.9e-05" ixz="2e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.029998 -0.029635 -0.497202" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/arm_link_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.029998 -0.029635 -0.497202" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/arm_link_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="arm_link_3_1">
+  <inertial>
+    <origin xyz="8.996148188104292e-05 -0.0016401503171895523 0.030158166609410397" rpy="0 0 0"/>
+    <mass value="0.8682775108175588"/>
+    <inertia ixx="0.001051" iyy="0.000457" izz="0.001027" ixy="0.0" iyz="4e-06" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="2e-06 0.027365 -0.724202" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/arm_link_3_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="2e-06 0.027365 -0.724202" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/arm_link_3_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="arm_link_4_1">
+  <inertial>
+    <origin xyz="-1.27358315974311e-07 -0.05537776241645874 0.08167478878686252" rpy="0 0 0"/>
+    <mass value="1.107043229986971"/>
+    <inertia ixx="0.002662" iyy="0.00207" izz="0.001154" ixy="-0.0" iyz="0.000109" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-9.8e-05 -0.029635 -0.757202" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/arm_link_4_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-9.8e-05 -0.029635 -0.757202" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/arm_link_4_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="gripper_left_1">
+  <inertial>
+    <origin xyz="0.00016368940373611752 -0.0034046432040574157 0.026373267713841297" rpy="0 0 0"/>
+    <mass value="0.010312448348830536"/>
+    <inertia ixx="8e-06" iyy="8e-06" izz="8e-06" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.001598 0.043365 -0.944702" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/gripper_left_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.001598 0.043365 -0.944702" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/gripper_left_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="gripper_right_1">
+  <inertial>
+    <origin xyz="0.00016368940373623591 0.003699579744783208 0.026333229908781286" rpy="0 0 0"/>
+    <mass value="0.010312448348830525"/>
+    <inertia ixx="8e-06" iyy="8e-06" izz="8e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.001598 0.011441 -0.944668" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/gripper_right_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.001598 0.011441 -0.944668" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/gripper_right_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="gripper_base_1">
+  <inertial>
+    <origin xyz="-1.2739367734722557e-07 0.007779242555503777 0.024657067130895327" rpy="0 0 0"/>
+    <mass value="0.08932144274561946"/>
+    <inertia ixx="5.1e-05" iyy="2.5e-05" izz="3e-05" ixy="0.0" iyz="-3e-06" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-9.8e-05 0.027365 -0.916202" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/gripper_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-9.8e-05 0.027365 -0.916202" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Manipulator_Pro_Gripper_Parent_description)/meshes/gripper_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Revolute 6" type="revolute">
+  <origin xyz="0.0 -0.027265 0.200704" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="base_link_upper_1"/>
+
+  
+  <axis xyz="0.0 0.0 -1.0"/>
+  <limit upper="3.05433" lower="-3.05433" effort="44.7" velocity="10"/>
+  <dynamics damping="0.5" friction="0.1"/>
+</joint>
+
+<joint name="Revolute 7" type="revolute">
+  <origin xyz="0.0 0.069 0.033" rpy="0 0 0"/>
+  <parent link="base_link_upper_1"/>
+  <child link="arm_link_1_1"/>
+  <axis xyz="-0.0 1.0 -0.0"/>
+  <limit upper="1.570796" lower="-1.570796" effort="44.7" velocity="10"/>
+  <dynamics damping="0.5" friction="0.1"/>
+</joint>
+
+<joint name="Revolute 8" type="revolute">
+  <origin xyz="0.029998 -0.0121 0.263498" rpy="0 0 0"/>
+  <parent link="arm_link_1_1"/>
+  <child link="arm_link_2_1"/>
+  <axis xyz="-0.0 1.0 -0.0"/>
+     <limit upper="3.05432" lower="${-0.2 if '$(arg use_gazebo)' == 'true' else 0.0}" effort="24.7" velocity="10"/>
+  <dynamics damping="0.5" friction="0.1"/>
+</joint>
+
+<joint name="Revolute 9" type="revolute">
+  <origin xyz="-0.03 -0.057 0.227" rpy="0 0 0"/>
+  <parent link="arm_link_2_1"/>
+  <child link="arm_link_3_1"/>
+  <axis xyz="0.0 -0.0 -1.0"/>
+  <limit upper="3.14159" lower="-3.14159" effort="24.7" velocity="10"/>
+  <dynamics damping="0.5" friction="0.1"/>
+</joint>
+
+<joint name="Revolute 10" type="revolute">
+  <origin xyz="0.0001 0.057 0.033" rpy="0 0 0"/>
+  <parent link="arm_link_3_1"/>
+  <child link="arm_link_4_1"/>
+  <axis xyz="-0.0 1.0 -0.0"/>
+  <limit upper="1.570796" lower="-1.570796" effort="24.7" velocity="10"/>
+  <dynamics damping="0.5" friction="0.1"/>
+</joint>
+
+<joint name="Revolute 17" type="revolute">
+  <origin xyz="0.0015 -0.016 0.0285" rpy="0 0 0"/>
+  <parent link="gripper_base_1"/>
+  <child link="gripper_left_1"/>
+  <axis xyz="1.0 0.0 -0.0"/>
+  <limit upper="0.261799" lower="-0.122173"  effort="5" velocity="5"/>
+  <dynamics damping="0.5" friction="0.05"/>
+</joint>
+
+<joint name="Revolute 18" type="revolute">
+  <origin xyz="0.0015 0.015924 0.028466" rpy="0 0 0"/>
+  <parent link="gripper_base_1"/>
+  <child link="gripper_right_1"/>
+  <axis xyz="-1.0 -0.0 0.0"/>
+  <limit upper="0.261799" lower="-0.122173"  effort="5" velocity="5"/>
+  <dynamics damping="0.5" friction="0.05"/>
+</joint>
+
+<joint name="Revolute 19" type="revolute">
+  <origin xyz="0.0 -0.057 0.159" rpy="0 0 0"/>
+  <parent link="arm_link_4_1"/>
+  <child link="gripper_base_1"/>
+  <axis xyz="-0.0 0.0 1.0"/>
+  <limit upper="3.14159" lower="-3.14159"  effort="24.7" velocity="10"/>
+  <dynamics damping="0.5" friction="0.1"/>
+</joint>
+
+</robot>

@@ -1,0 +1,4 @@
+# U2D2 (FTDI): turunkan latency timer dari 16 ms ke 1 ms setiap kali dicolok.
+# Pasang: sudo cp 99-u2d2-latency.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules
+# lalu cabut-colok U2D2. Cek: cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer  (harus 1)
+ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}="1"

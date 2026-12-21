@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>manipulator_twin</name>
+  <version>0.1.0</version>
+  <description>Digital twin Manipulator Pro (master ros2_control position mode + Gazebo cermin /sim) dan GUI Forward/Inverse Kinematics.</description>
+  <maintainer email="createstudent1988@gmail.com">MuhammadAlfarrel</maintainer>
+  <license>TODO</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>python_qt_binding</exec_depend>
+  <exec_depend>controller_manager</exec_depend>
+  <exec_depend>position_controllers</exec_depend>
+  <exec_depend>joint_state_broadcaster</exec_depend>
+  <exec_depend>joint_trajectory_controller</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>gz_ros2_control</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>Manipulator_Pro_Gripper_Parent_description</exec_depend>
+  <exec_depend>manipulator_kinematics</exec_depend>
+  <!-- driver servo H54-100, hanya dipakai di mode hybrid / real -->
+  <exec_depend>dynamixel_hardware_interface</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,17 @@
+[0.754s] Invoking command in '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description': PYTHONPATH=/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/build --no-deps symlink_data
+[0.955s] running develop
+[1.083s] running egg_info
+[1.083s] writing Manipulator_Pro_Gripper_Parent_description.egg-info/PKG-INFO
+[1.083s] writing dependency_links to Manipulator_Pro_Gripper_Parent_description.egg-info/dependency_links.txt
+[1.084s] writing entry points to Manipulator_Pro_Gripper_Parent_description.egg-info/entry_points.txt
+[1.084s] writing requirements to Manipulator_Pro_Gripper_Parent_description.egg-info/requires.txt
+[1.084s] writing top-level names to Manipulator_Pro_Gripper_Parent_description.egg-info/top_level.txt
+[1.085s] reading manifest file 'Manipulator_Pro_Gripper_Parent_description.egg-info/SOURCES.txt'
+[1.086s] writing manifest file 'Manipulator_Pro_Gripper_Parent_description.egg-info/SOURCES.txt'
+[1.087s] running build_ext
+[1.087s] Creating /home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages/Manipulator-Pro-Gripper-Parent-description.egg-link (link to .)
+[1.087s] 
+[1.087s] Installed /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description
+[1.088s] running symlink_data
+[1.088s] error: can't copy '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/config/display.rviz': doesn't exist or not a regular file
+[1.107s] Invoked command in '/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description' returned '1': PYTHONPATH=/home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alfarrel/tugas_akhir/magang/install/Manipulator_Pro_Gripper_Parent_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alfarrel/tugas_akhir/magang/build/Manipulator_Pro_Gripper_Parent_description/build --no-deps symlink_data

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libkinematics_core.a CMakeFiles/kinematics_core.dir/src/chain_kinematics.cpp.o
+/usr/bin/ranlib libkinematics_core.a

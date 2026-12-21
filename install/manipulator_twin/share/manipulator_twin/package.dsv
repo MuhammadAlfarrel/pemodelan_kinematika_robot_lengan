@@ -1,0 +1,9 @@
+source;share/manipulator_twin/hook/pythonpath.ps1
+source;share/manipulator_twin/hook/pythonpath.dsv
+source;share/manipulator_twin/hook/pythonpath.sh
+source;share/manipulator_twin/hook/ament_prefix_path.ps1
+source;share/manipulator_twin/hook/ament_prefix_path.dsv
+source;share/manipulator_twin/hook/ament_prefix_path.sh
+source;../../build/manipulator_twin/share/manipulator_twin/hook/pythonpath_develop.ps1
+source;../../build/manipulator_twin/share/manipulator_twin/hook/pythonpath_develop.dsv
+source;../../build/manipulator_twin/share/manipulator_twin/hook/pythonpath_develop.sh

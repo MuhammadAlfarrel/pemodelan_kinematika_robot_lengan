@@ -1,0 +1,64 @@
+[0.043s] Invoking command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics': /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.050s] UpdateCTestConfiguration  from :/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/CTestConfiguration.ini
+[0.050s] Parse Config file:/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/CTestConfiguration.ini
+[0.050s]    Site: roxyezss-computer
+[0.050s]    Build name: (empty)
+[0.050s]  Add coverage exclude regular expressions.
+[0.050s] Create new tag: 20261221-1446 - Experimental
+[0.051s] UpdateCTestConfiguration  from :/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/CTestConfiguration.ini
+[0.051s] Parse Config file:/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/CTestConfiguration.ini
+[0.051s] Test project /home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics
+[0.051s] Constructing a list of tests
+[0.051s] Done constructing a list of tests
+[0.051s] Updating test list for fixtures
+[0.051s] Added 0 tests to meet fixture requirements
+[0.051s] Checking test dependency graph...
+[0.051s] Checking test dependency graph end
+[0.051s] test 1
+[0.051s]     Start 1: test_chain_kinematics
+[0.051s] 
+[0.051s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml" "--package-name" "manipulator_kinematics" "--output-file" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/ament_cmake_gtest/test_chain_kinematics.txt" "--command" "/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_chain_kinematics" "--gtest_output=xml:/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml"
+[0.051s] 1: Test timeout computed to be: 60
+[0.106s] 1: -- run_test.py: invoking following command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics':
+[0.106s] 1:  - /home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_chain_kinematics --gtest_output=xml:/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml
+[0.108s] 1: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[0.108s] 1: [==========] Running 10 tests from 1 test suite.
+[0.108s] 1: [----------] Global test environment set-up.
+[0.108s] 1: [----------] 10 tests from ChainKinematics
+[0.108s] 1: [ RUN      ] ChainKinematics.ForwardZeroPose
+[0.108s] 1: [       OK ] ChainKinematics.ForwardZeroPose (0 ms)
+[0.108s] 1: [ RUN      ] ChainKinematics.ForwardReferencePose
+[0.108s] 1: [       OK ] ChainKinematics.ForwardReferencePose (1 ms)
+[0.108s] 1: [ RUN      ] ChainKinematics.JacobianMatchesFiniteDifference
+[0.108s] 1: [       OK ] ChainKinematics.JacobianMatchesFiniteDifference (0 ms)
+[0.108s] 1: [ RUN      ] ChainKinematics.IkRoundTripPositionOnly
+[0.113s] 1: [       OK ] ChainKinematics.IkRoundTripPositionOnly (5 ms)
+[0.113s] 1: [ RUN      ] ChainKinematics.IkToolDownReachablePoint
+[0.113s] 1: [       OK ] ChainKinematics.IkToolDownReachablePoint (0 ms)
+[0.113s] 1: [ RUN      ] ChainKinematics.IkUnreachablePointFails
+[0.121s] 1: [       OK ] ChainKinematics.IkUnreachablePointFails (8 ms)
+[0.121s] 1: [ RUN      ] ChainKinematics.IkFullPoseHonoursYaw
+[0.122s] 1: [       OK ] ChainKinematics.IkFullPoseHonoursYaw (1 ms)
+[0.122s] 1: [ RUN      ] ChainKinematics.InverseAllGivesDistinctValidSolutions
+[0.133s] 1: [       OK ] ChainKinematics.InverseAllGivesDistinctValidSolutions (10 ms)
+[0.133s] 1: [ RUN      ] ChainKinematics.InverseAllPositionOnlyReturnsRequestedCandidates
+[0.136s] 1: [       OK ] ChainKinematics.InverseAllPositionOnlyReturnsRequestedCandidates (4 ms)
+[0.136s] 1: [ RUN      ] ChainKinematics.TcpOffsetMovesAlongApproachAxis
+[0.136s] 1: [       OK ] ChainKinematics.TcpOffsetMovesAlongApproachAxis (0 ms)
+[0.136s] 1: [----------] 10 tests from ChainKinematics (29 ms total)
+[0.136s] 1: 
+[0.136s] 1: [----------] Global test environment tear-down
+[0.137s] 1: [==========] 10 tests from 1 test suite ran. (29 ms total)
+[0.137s] 1: [  PASSED  ] 10 tests.
+[0.137s] 1: -- run_test.py: return code 0
+[0.137s] 1: -- run_test.py: inject classname prefix into gtest result file '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml'
+[0.137s] 1: -- run_test.py: verify result file '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics/test_results/manipulator_kinematics/test_chain_kinematics.gtest.xml'
+[0.146s] 1/1 Test #1: test_chain_kinematics ............   Passed    0.09 sec
+[0.146s] 
+[0.146s] 100% tests passed, 0 tests failed out of 1
+[0.146s] 
+[0.146s] Label Time Summary:
+[0.146s] gtest    =   0.09 sec*proc (1 test)
+[0.146s] 
+[0.146s] Total Test time (real) =   0.10 sec
+[0.149s] Invoked command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics' returned '0': /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process

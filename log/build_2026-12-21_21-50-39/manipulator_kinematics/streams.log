@@ -1,0 +1,33 @@
+[0.207s] Invoking command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble /usr/bin/cmake --build /home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics -- -j12 -l12
+[0.250s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[0.250s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[0.250s] [35m[1mConsolidate compiler generated dependencies of target kinematics_core[0m
+[0.262s] [ 54%] Built target kinematics_core
+[0.262s] [ 54%] Built target gtest_main
+[0.262s] [ 54%] Built target gtest
+[0.271s] [35m[1mConsolidate compiler generated dependencies of target test_chain_kinematics[0m
+[0.272s] [35m[1mConsolidate compiler generated dependencies of target kinematics_tool[0m
+[0.285s] [ 72%] Built target test_chain_kinematics
+[0.291s] [100%] Built target kinematics_tool
+[0.302s] Invoked command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble /usr/bin/cmake --build /home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics -- -j12 -l12
+[0.311s] Invoking command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble /usr/bin/cmake --install /home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics
+[0.317s] -- Install configuration: ""
+[0.318s] -- Execute custom install script
+[0.318s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/lib/manipulator_kinematics/kinematics_tool
+[0.318s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/config/kinematics.yaml
+[0.318s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/package_run_dependencies/manipulator_kinematics
+[0.318s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/parent_prefix_path/manipulator_kinematics
+[0.319s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/ament_prefix_path.sh
+[0.319s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/ament_prefix_path.dsv
+[0.319s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/path.sh
+[0.319s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/environment/path.dsv
+[0.319s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.bash
+[0.319s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.sh
+[0.319s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.zsh
+[0.320s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/local_setup.dsv
+[0.320s] -- Symlinking: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/package.dsv
+[0.327s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/ament_index/resource_index/packages/manipulator_kinematics
+[0.328s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/cmake/manipulator_kinematicsConfig.cmake
+[0.328s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/cmake/manipulator_kinematicsConfig-version.cmake
+[0.328s] -- Up-to-date symlink: /home/alfarrel/tugas_akhir/magang/install/manipulator_kinematics/share/manipulator_kinematics/package.xml
+[0.330s] Invoked command in '/home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alfarrel/tugas_akhir/ros2_ws/install/manipulator_twin:/home/alfarrel/tugas_akhir/ros2_ws/install/Manipulator_Pro_Gripper_Parent_description:/opt/ros/humble /usr/bin/cmake --install /home/alfarrel/tugas_akhir/magang/build/manipulator_kinematics

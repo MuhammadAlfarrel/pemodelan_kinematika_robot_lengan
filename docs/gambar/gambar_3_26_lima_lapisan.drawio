@@ -1,0 +1,123 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="lima-lapisan" name="Gambar 3.26 Lima Lapisan">
+    <mxGraphModel dx="1100" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Judul -->
+        <mxCell id="judul" value="&lt;b&gt;Arsitektur Lima Lapisan Sistem Simulasi&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;mode:=sim (hardware_joint_count = 0)&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="220" y="20" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ================= Lapisan (kotak) ================= -->
+        <!-- Lapisan 1 -->
+        <mxCell id="L1" value="&lt;b&gt;Lapisan 1 · GUI (twin_gui)&lt;/b&gt;&lt;br&gt;Python rclpy + Qt&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Input FK dan IK, tabel solusi IK, kotak validasi&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=13;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="220" y="90" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="R1" value="25 Hz" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="78" width="60" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Lapisan 2 -->
+        <mxCell id="L2" value="&lt;b&gt;Lapisan 2 · kinematics_tool&lt;/b&gt;&lt;br&gt;Node C++ (Eigen)&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;FK, IK (Damped Least Squares), trajectory minimum-jerk, verifikasi hasil&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=13;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="220" y="270" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="R2" value="10 Hz" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="258" width="60" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Lapisan 3 -->
+        <mxCell id="L3" value="&lt;b&gt;Lapisan 3 · ros2_control&lt;/b&gt;&lt;br&gt;controller_manager&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;arm_controller (JointTrajectoryController), gripper_controller, joint_state_broadcaster&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=13;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="220" y="450" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="R3" value="100 Hz" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="438" width="60" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Lapisan 4 -->
+        <mxCell id="L4" value="&lt;b&gt;Lapisan 4 · Hardware interface (mock)&lt;/b&gt;&lt;br&gt;8 joint: 6 joint lengan + 2 joint gripper&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;calculate_dynamics = false, nilai state = command&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontSize=13;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="220" y="630" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="R4" value="100 Hz" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="618" width="60" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Lapisan 5 -->
+        <mxCell id="L5" value="&lt;b&gt;Lapisan 5 · Gazebo (namespace /sim)&lt;/b&gt;&lt;br&gt;twin_follower (JointGroupPositionController)&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Menampilkan gerak robot, jam simulasi lewat clock_bridge&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontSize=13;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="220" y="810" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="R5" value="1000 Hz" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="735" y="798" width="70" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ================= Panah perintah (ke bawah, garis penuh) ================= -->
+        <mxCell id="F12" value="/kin/fk_query&lt;br&gt;/kin/ik_query&lt;br&gt;/kin/move_joints" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;align=right;labelPosition=left;verticalLabelPosition=middle;verticalAlign=middle;spacingRight=8;" edge="1" parent="1" source="L1" target="L2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F23" value="Action FollowJointTrajectory&lt;br&gt;/arm_controller/follow_joint_trajectory" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;align=right;labelPosition=left;verticalLabelPosition=middle;verticalAlign=middle;spacingRight=8;" edge="1" parent="1" source="L2" target="L3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F34" value="Command interface&lt;br&gt;position (8 joint)" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;align=right;labelPosition=left;verticalLabelPosition=middle;verticalAlign=middle;spacingRight=8;" edge="1" parent="1" source="L3" target="L4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F45" value="/joint_states → twin_bridge →&lt;br&gt;/sim/twin_follower/commands" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;align=right;labelPosition=left;verticalLabelPosition=middle;verticalAlign=middle;spacingRight=8;" edge="1" parent="1" source="L4" target="L5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ================= Panah umpan balik (ke atas, garis putus-putus) ================= -->
+        <mxCell id="B21" value="/kin/fk_result, /kin/ik_solutions&lt;br&gt;/kin/tcp_actual, /kin/status" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;dashed=1;dashPattern=6 4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.7;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;align=left;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;spacingLeft=8;" edge="1" parent="1" source="L2" target="L1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B32" value="/joint_states" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;dashed=1;dashPattern=6 4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.7;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;align=left;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;spacingLeft=8;" edge="1" parent="1" source="L3" target="L2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B43" value="State interface&lt;br&gt;position, velocity" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;dashed=1;dashPattern=6 4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.7;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;align=left;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;spacingLeft=8;" edge="1" parent="1" source="L4" target="L3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B54" value="/sim/joint_states → twin_bridge&lt;br&gt;(pemantauan selisih, /twin/status)" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;dashed=1;dashPattern=6 4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.7;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;align=left;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;spacingLeft=8;" edge="1" parent="1" source="L5" target="L4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ================= Keterangan ================= -->
+        <mxCell id="leg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="300" y="915" width="400" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="leg1a" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;strokeColor=#333333;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="315" y="940" as="sourcePoint" />
+            <mxPoint x="365" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg1b" value="Aliran perintah" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="372" y="928" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="leg2a" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;strokeColor=#666666;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="940" as="sourcePoint" />
+            <mxPoint x="550" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg2b" value="Umpan balik / hasil" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="557" y="928" width="130" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

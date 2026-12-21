@@ -1,0 +1,1 @@
+/home/alfarrel/tugas_akhir/magang/src/manipulator_twin/launch/gui.launch.py

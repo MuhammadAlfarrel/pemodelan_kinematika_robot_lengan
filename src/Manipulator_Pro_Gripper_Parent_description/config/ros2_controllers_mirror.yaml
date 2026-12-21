@@ -1,0 +1,28 @@
+# Controller Gazebo CERMIN (namespace /sim). Robot Gazebo hanya mengikuti /joint_states master
+# lewat twin_bridge; tidak ada trajectory/action di sini supaya tidak bisa dipakai memerintah robot.
+#
+# Kekakuan pengikut: gz_ros2_control (Humble) menghitung kecepatan joint =
+#   -position_proportional_gain * error * update_rate
+# dengan gain terkunci 0.1 (plugin Humble tidak membaca file parameter untuk node-nya).
+# Konstanta waktu pengejaran = 1 / (0.1 * update_rate): 100 Hz -> 100 ms, 1000 Hz -> 10 ms.
+/sim/controller_manager:
+  ros__parameters:
+    update_rate: 1000
+    use_sim_time: true
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    twin_follower:
+      type: position_controllers/JointGroupPositionController
+
+/sim/twin_follower:
+  ros__parameters:
+    # Urutan ini dipakai twin_bridge saat mengirim perintah.
+    joints:
+      - "Revolute 6"
+      - "Revolute 7"
+      - "Revolute 8"
+      - "Revolute 9"
+      - "Revolute 10"
+      - "Revolute 19"
+      - "Revolute 17"
+      - "Revolute 18"

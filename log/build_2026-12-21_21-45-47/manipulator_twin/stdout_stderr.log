@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating manipulator_twin.egg-info
+writing manipulator_twin.egg-info/PKG-INFO
+writing dependency_links to manipulator_twin.egg-info/dependency_links.txt
+writing entry points to manipulator_twin.egg-info/entry_points.txt
+writing requirements to manipulator_twin.egg-info/requires.txt
+writing top-level names to manipulator_twin.egg-info/top_level.txt
+writing manifest file 'manipulator_twin.egg-info/SOURCES.txt'
+reading manifest file 'manipulator_twin.egg-info/SOURCES.txt'
+writing manifest file 'manipulator_twin.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/python3.10/site-packages/manipulator-twin.egg-link (link to .)
+Installing twin_bridge script to /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/manipulator_twin
+Installing twin_gui script to /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/lib/manipulator_twin
+
+Installed /home/alfarrel/tugas_akhir/magang/build/manipulator_twin
+running symlink_data
+creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index
+creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index
+creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index/packages
+symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/resource/manipulator_twin -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/ament_index/resource_index/packages
+symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/package.xml -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin
+creating /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch
+symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/launch/gui.launch.py -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch
+symbolically linking /home/alfarrel/tugas_akhir/magang/build/manipulator_twin/launch/twin_bringup.launch.py -> /home/alfarrel/tugas_akhir/magang/install/manipulator_twin/share/manipulator_twin/launch
